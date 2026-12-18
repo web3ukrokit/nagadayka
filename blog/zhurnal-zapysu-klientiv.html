@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Журнал запису клієнтів: папір, Google-таблиця чи бот — Нагадайка</title>
+<meta name="description" content="Як вести журнал запису клієнтів майстру краси: паперовий журнал, Google-таблиця або бот для запису. Що записувати, плюси й мінуси кожного варіанта і як перейти без втрати клієнтів.">
+<link rel="canonical" href="https://web3ukrokit.github.io/nagadayka/blog/zhurnal-zapysu-klientiv.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Нагадайка">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="Журнал запису клієнтів: папір, Google-таблиця чи бот — Нагадайка">
+<meta property="og:description" content="Як вести журнал запису клієнтів майстру краси: паперовий журнал, Google-таблиця або бот для запису. Що записувати, плюси й мінуси кожного варіанта і як перейти без втрати клієнтів.">
+<meta property="og:url" content="https://web3ukrokit.github.io/nagadayka/blog/zhurnal-zapysu-klientiv.html">
+<meta property="og:image" content="https://web3ukrokit.github.io/nagadayka/og/zhurnal-zapysu-klientiv.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://web3ukrokit.github.io/nagadayka/og/zhurnal-zapysu-klientiv.png">
+<link rel="icon" href="/nagadayka/favicon.ico" sizes="32x32">
+<link rel="icon" href="/nagadayka/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/nagadayka/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f4ee;--card:#fdfbf7;--raised:#efe9df;--ink:#1f1b16;--sec:#5e554a;--mute:#7b7266;
+  --line:rgba(31,27,22,.09);--accent:#b5503c;--accent-ink:#b5503c;--on-accent:#fff;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --sans:Onest,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+.t{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:.92em}
+
+nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:17px;text-decoration:none}
+.logo svg{width:20px;height:20px;stroke:var(--accent-ink);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.navlink{display:inline-block;padding:6px 0;font-size:15px;font-weight:500;text-decoration:none;color:var(--sec);transition:color .15s var(--ease)}
+.navr{display:flex;gap:24px;align-items:center}
+.navlink:hover{color:var(--ink)}
+
+.btn{display:inline-flex;align-items:center;height:48px;padding:0 20px;border-radius:10px;font:500 16px/1 var(--sans);text-decoration:none;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,.navlink:focus-visible,summary:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px}
+.primary{background:var(--accent);color:var(--on-accent)}
+.primary:hover{background:#a24734}
+.secondary{background:var(--raised);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.secondary:hover{background:var(--card)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center;min-height:min(calc(100svh - 64px),840px);padding:32px 0 64px}
+h1{font-variant-numeric:tabular-nums;font-weight:500;font-size:clamp(40px,5.6vw,64px);line-height:1.04;letter-spacing:-.03em;margin:0 0 24px;max-width:14ch}
+.eyebrow{font-size:15px;color:var(--mute);margin:0 0 16px}
+.lead{font-size:19px;line-height:1.55;color:var(--sec);max-width:36rem;margin:0 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.note{margin:16px 0 0;font-size:14px;color:var(--mute)}
+.phone{justify-self:end;width:min(360px,100%);aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:var(--raised);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.phone video{display:block;width:100%;height:100%;object-fit:cover}
+
+section{padding:96px 0}
+h2{font-weight:500;font-size:clamp(30px,3.6vw,40px);line-height:1.12;letter-spacing:-.02em;margin:0 0 16px}
+.sub{color:var(--sec);max-width:36rem;margin:0 0 48px;font-size:17px}
+
+.offer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px;padding:24px 28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.offer p{margin:0;font-size:17px;color:var(--sec);max-width:40rem}
+.offer b{display:block;font-weight:500;color:var(--ink);font-size:20px;margin-bottom:4px}
+.offer a{font-weight:500;color:var(--accent-ink);text-decoration:none;white-space:nowrap}
+.offer a:hover{text-decoration:underline;text-underline-offset:4px}
+
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px}
+.why h3{font-weight:500;font-size:19px;margin:0 0 8px}
+.why p{margin:0;color:var(--sec)}
+
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:32px}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:16px}
+.steps .t{color:var(--accent-ink);padding-top:2px}
+.steps h3{font-weight:500;font-size:19px;margin:0 0 4px}
+.steps p{margin:0;color:var(--sec)}
+
+.day{border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line),0 8px 24px rgba(0,0,0,.06);padding:8px}
+.day header{display:flex;justify-content:space-between;align-items:baseline;padding:16px 16px 12px}
+.day header b{font-weight:500;font-size:17px}
+.day header span{font-size:13px;color:var(--mute)}
+.row{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;min-height:56px;padding:8px 16px;border-radius:8px}
+.row+.row{box-shadow:0 -1px 0 var(--line)}
+.row .t{color:var(--sec)}
+.row b{display:block;font-weight:500;font-size:15px}
+.row small{display:block;font-size:13px;color:var(--mute)}
+.st{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:6px;white-space:nowrap}
+.st i{width:6px;height:6px;border-radius:50%;background:var(--mute)}
+.st.ok{color:var(--ink)}.st.ok i{background:#4a9a6a}
+.row.new{background:var(--raised)}
+.st.nw i{background:var(--accent-ink)}
+
+.price{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px}
+.plan{padding:28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.plan.main{box-shadow:inset 0 0 0 1px var(--accent-ink)}
+.plan h3{font-weight:500;font-size:16px;color:var(--sec);margin:0 0 16px}
+.fig{font-weight:500;font-size:40px;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:0 0 16px}
+.fig small{font-size:16px;color:var(--mute);letter-spacing:0;font-weight:400}
+.plan p{margin:0;color:var(--sec);font-size:15px}
+
+.faq{max-width:760px}
+details{box-shadow:0 1px 0 var(--line);padding:20px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px;font-weight:500;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary svg{flex:none;width:18px;height:18px;stroke:var(--mute);fill:none;stroke-width:1.5;margin-top:4px;transition:transform .18s var(--ease)}
+details[open] summary svg{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--sec);max-width:40rem}
+
+.final{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.final p{margin:0;color:var(--sec);max-width:32rem}
+footer{padding:32px 0;font-size:14px;color:var(--mute);box-shadow:0 -1px 0 var(--line)}
+footer a{display:inline-block;padding:4px 0;text-decoration:none;color:var(--sec)}
+footer a:hover{color:var(--ink)}
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px;max-width:1000px}
+.who h3{font-weight:500;font-size:19px;margin:0 0 8px}
+.who ul{margin:0;padding-left:20px;color:var(--sec)}.who li{margin:6px 0}
+.who p{margin:0 0 12px;color:var(--sec)}
+.who a{color:var(--accent-ink);text-underline-offset:3px}
+.arts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 64px;max-width:1000px}
+.arts li{box-shadow:0 1px 0 var(--line);padding:14px 0}
+.arts a{color:var(--ink);text-decoration:none;font-weight:500}.arts a:hover{color:var(--accent-ink)}
+
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;gap:48px;min-height:0;padding:48px 0 64px}
+  h1{font-size:40px;max-width:none}
+  .lead{font-size:18px}
+  .phone{justify-self:center;width:min(320px,100%)}
+  section{padding:72px 0}
+  .why,.how,.who{grid-template-columns:1fr;gap:32px 0}
+  .arts{grid-template-columns:1fr}
+  .price{grid-template-columns:1fr}
+  .day header span{display:none}
+}
+@media(max-width:480px){.navr{gap:16px}.navr .opt{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.crumbs{font-size:14px;color:var(--mute);margin:32px 0 16px}.crumbs a{color:var(--sec);text-decoration:none}
+article{max-width:720px;padding:0 0 64px}
+article h1{font-size:clamp(32px,4.4vw,48px);max-width:none;margin-bottom:16px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 32px}
+article .answer{font-size:19px;line-height:1.6;color:var(--ink);margin:0 0 32px;padding:0 0 28px;box-shadow:0 1px 0 var(--line)}
+article h2{font-size:26px;margin:48px 0 12px}
+article h3{font-weight:500;font-size:19px;margin:28px 0 8px}
+article p,article li{font-size:17px;line-height:1.7;color:var(--ink)}
+article ul,article ol{padding-left:22px}article li{margin:6px 0}
+article a{color:var(--accent-ink);text-underline-offset:3px}
+article b{font-weight:600}
+blockquote,.tpl{margin:16px 0;padding:16px 20px;border-radius:12px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font-size:16px;line-height:1.7;color:var(--ink)}
+blockquote{font-family:var(--sans)}
+.cta{margin:56px 0 0;padding:24px 28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+.cta p{margin:0;color:var(--sec);font-size:16px;max-width:30rem}.cta b{display:block;color:var(--ink);font-weight:500;font-size:18px;margin-bottom:4px}
+.cta p a{color:var(--sec)}
+.more{margin:48px 0 0}.more h2{font-size:22px;margin:0 0 12px}
+.list{list-style:none;padding:0;margin:0;max-width:760px}
+.list li{box-shadow:0 1px 0 var(--line);padding:20px 0}
+.list a{text-decoration:none;font-weight:500;font-size:19px;color:var(--ink)}.list a:hover{color:var(--accent-ink)}
+.list p{margin:6px 0 0;color:var(--sec);font-size:15px}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Журнал запису клієнтів: папір, Google-таблиця чи бот", "description": "Як вести журнал запису клієнтів майстру краси: паперовий журнал, Google-таблиця або бот для запису. Що записувати, плюси й мінуси кожного варіанта і як перейти без втрати клієнтів.", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "uk", "image": {"@type": "ImageObject", "url": "https://web3ukrokit.github.io/nagadayka/og/zhurnal-zapysu-klientiv.png", "width": 1200, "height": 630}, "mainEntityOfPage": "https://web3ukrokit.github.io/nagadayka/blog/zhurnal-zapysu-klientiv.html", "author": {"@type": "Organization", "name": "Нагадайка", "url": "https://web3ukrokit.github.io/nagadayka/"}, "publisher": {"@type": "Organization", "@id": "https://web3ukrokit.github.io/nagadayka/#org", "name": "Нагадайка", "alternateName": ["Nahadaika", "Nagadayka"], "url": "https://web3ukrokit.github.io/nagadayka/", "logo": {"@type": "ImageObject", "url": "https://web3ukrokit.github.io/nagadayka/icon-512.png", "width": 512, "height": 512}, "sameAs": ["https://t.me/nahadaika_bot"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Головна", "item": "https://web3ukrokit.github.io/nagadayka/"}, {"@type": "ListItem", "position": 2, "name": "Статті", "item": "https://web3ukrokit.github.io/nagadayka/blog/"}, {"@type": "ListItem", "position": 3, "name": "Журнал запису клієнтів: папір, Google-таблиця чи бот", "item": "https://web3ukrokit.github.io/nagadayka/blog/zhurnal-zapysu-klientiv.html"}]}</script>
+</head>
+<body>
+<div class="w">
+<nav>
+  <a class="logo" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Нагадайка</a>
+  <div class="navr"><a class="navlink" href="../blog/">Статті</a><a class="navlink opt" href="../about.html">Про проект</a><a class="navlink" href="https://t.me/nahadaika_bot">Відкрити бота</a></div>
+</nav>
+<p class="crumbs"><a href="../">Головна</a> / <a href="./">Статті</a></p>
+<article>
+<h1>Журнал запису клієнтів: папір, Google-таблиця чи бот</h1>
+<p class="meta">Оновлено 18 грудня 2026</p>
+<p class="answer">Журнал запису клієнтів можна вести на папері, у Google-таблиці або в боті для запису. Папір простий і нічого не коштує, таблиця зручна для бази клієнтів і доступна з телефона, а бот дозволяє клієнтам записуватись самостійно й отримувати нагадування. Обирайте за кількістю клієнтів і тим, скільки часу у вас забирає листування.</p>
+<p>Журнал запису — це не просто список, хто й коли прийде. Це ваш робочий графік, база клієнтів і пам'ять про те, хто що робив минулого разу. Від того, як він ведеться, залежить, скільки часу йде на запис і як часто трапляються накладки. Розберемо три основні варіанти без прикрас.</p>
+
+<h2>Що варто записувати в журнал</h2>
+<p>Незалежно від формату, мінімальний набір однаковий:</p>
+<ul>
+<li>дата й час візиту, а також тривалість процедури;</li>
+<li>ім'я клієнта і телефон або контакт у месенджері;</li>
+<li>послуга і, якщо працюєте не самі, майстер;</li>
+<li>статус: підтвердила, перенесла, скасувала, не прийшла;</li>
+<li>короткі нотатки: колір, форма, алергія, побажання.</li>
+</ul>
+<p>Статус і нотатки часто пропускають, хоча саме вони найкорисніші. Нотатки допомагають підготуватися до візиту, а статуси показують, хто з клієнтів регулярно переносить або не приходить.</p>
+
+<p>Пам'ятайте, що телефони й нотатки клієнтів — це особисті дані. Не залишайте журнал на видноті, не відкривайте таблицю за принципом «для всіх, у кого є посилання» і давайте доступ лише тим, кому він справді потрібен. Якщо клієнтка просить видалити її дані, видаліть їх з усіх місць, де вони зберігаються.</p>
+
+<h2>Паперовий журнал</h2>
+<p>Класика, з якої починають майже всі: блокнот або щоденник на столі, розграфлений по днях і годинах.</p>
+<p><b>Плюси:</b> нічого не коштує, не залежить від інтернету й заряду телефона, швидко записати від руки, весь день видно одним поглядом.</p>
+<p><b>Мінуси:</b> журнал є лише там, де він лежить. Коли клієнтка пише ввечері, а журнал у кабінеті, точно відповісти не вийде. Нагадувати доводиться вручну, пошук «коли вона була востаннє» займає час, а виправлення й переноси швидко перетворюють сторінку на чернетку. Якщо журнал загубиться, разом із ним зникне й база клієнтів.</p>
+
+<h2>Google-таблиця</h2>
+<p>Наступний крок для тих, хто хоче мати журнал завжди під рукою. Зазвичай роблять два аркуші: записи по днях і базу клієнтів.</p>
+<p><b>Плюси:</b> безкоштовно, доступно з телефона й комп'ютера, легко шукати клієнта за ім'ям чи телефоном, можна відкрити доступ колезі чи адміністратору. З таблиці зручно рахувати, скільки процедур було за місяць.</p>
+<p><b>Мінуси:</b> на телефоні таблицю незручно редагувати між процедурами. Запис усе одно робите ви, після листування з клієнткою. Нагадування клієнтам таблиця не надсилає. Коли таблицю редагують двоє, легко випадково записати двох людей на один час.</p>
+<p>Порада: якщо обираєте таблицю, робіть один рядок на один запис і окремий стовпчик для статусу. Тоді таблицю легко фільтрувати, і через кілька місяців вона залишиться читабельною.</p>
+
+<h2>Бот для запису</h2>
+<p>Тут журнал ведеться сам: клієнт обирає послугу й вільний час, а запис з'являється в графіку без вашої участі. Як це влаштовано, описано в статті <a href="telegram-bot-dlia-zapysu.html">«Telegram-бот для запису клієнтів: як це працює і кому підходить»</a>.</p>
+<p><b>Плюси:</b> клієнти записуються самі, навіть уночі. Накладок не буває, бо зайнятий час уже не показується. Нагадування приходять автоматично. Перенос і скасування теж робить клієнт, а ви отримуєте сповіщення.</p>
+<p><b>Мінуси:</b> зазвичай це платно після пробного періоду. Потрібно один раз налаштувати послуги й графік. І клієнти мають користуватися месенджером, у якому працює бот.</p>
+
+<h2>Як обрати</h2>
+<p>Простий орієнтир за навантаженням:</p>
+<ul>
+<li><b>Кілька клієнтів на тиждень, переважно постійні.</b> Паперового журналу або календаря в телефоні цілком достатньо.</li>
+<li><b>Кілька клієнтів на день, база росте.</b> Таблиця допоможе не загубити клієнтів і швидко знаходити історію візитів.</li>
+<li><b>Щільний графік, багато нових клієнтів з Instagram, регулярні неявки.</b> Тут найбільше часу економить бот, бо прибирає і листування, і ручні нагадування.</li>
+</ul>
+<p>Окремо подумайте, скільки часу забирає саме запис, а не ведення журналу. Якщо більшість часу йде на листування «а є віконце?», жоден формат журналу цього не вирішить. Вирішує лише самостійний запис клієнтом. Безкоштовні й платні варіанти такого запису ми розібрали в статті <a href="programa-dlia-zapysu-bezkoshtovno.html">«Програма для запису клієнтів безкоштовно: що реально є у 2026»</a>.</p>
+
+<h2>Як перейти на новий формат без втрат</h2>
+<ol>
+<li>Перенесіть у новий журнал усі майбутні записи. Минулі можна не переносити, достатньо бази постійних клієнтів.</li>
+<li>Тиждень-два ведіть обидва журнали паралельно, щоб нічого не загубити.</li>
+<li>Повідомте постійним клієнткам, що тепер записатись можна за посиланням. Хто звик писати, може продовжувати, а такі записи ви вносите самі.</li>
+<li>Оновіть шапку профілю й закріплене повідомлення, щоб нові клієнти одразу бачили новий спосіб запису.</li>
+</ol>
+
+<h2>Журнал як джерело підказок</h2>
+<p>Добре вести журнал корисно не лише для графіка. Раз на місяць перегляньте його: які дні й години заповнюються першими, які послуги просять найчастіше, хто з клієнтів давно не приходив. Це підкаже, коли варто відкрити більше вікон, а кому з постійних клієнток можна написати й запропонувати запис.</p>
+
+<h2>Коротко</h2>
+<ul>
+<li>Записуйте не лише дату й час, а й статус візиту та нотатки.</li>
+<li>Папір підходить для невеликого потоку постійних клієнтів.</li>
+<li>Таблиця зручна для бази й доступу з телефона, але запис і нагадування робите ви.</li>
+<li>Бот веде журнал сам, прибирає накладки й нагадує клієнтам, але зазвичай платний.</li>
+<li>Переходьте поступово: тиждень-два ведіть обидва журнали.</li>
+</ul>
+<div class="cta"><p><b>Запис і нагадування без листування</b>Нагадайка — <a href="../">онлайн-запис у Telegram</a> для майстрів. Клієнт сам обирає час, бот нагадує про візит. 14 днів безкоштовно</p><a class="btn primary" href="https://t.me/nahadaika_bot">Спробувати</a></div>
+<div class="more"><h2>Читайте також</h2><ul class="list"><li><a href="telegram-bot-dlia-zapysu.html">Telegram-бот для запису клієнтів: як це працює і кому підходить</a><p>Як працює Telegram-бот для запису клієнтів: що бачить клієнт, що отримує майстер, як влаштовані нагадування, перенос і лист очікування, і кому такий формат підходить, а кому ні.</p></li><li><a href="nevyavky.html">Як зменшити неявки клієнтів: 5 способів для майстра</a><p>П&#x27;ять практичних способів зменшити кількість клієнтів, які не приходять на запис: нагадування, підтвердження, простий перенос, передоплата і правила запису.</p></li><li><a href="programa-dlia-zapysu-bezkoshtovno.html">Програма для запису клієнтів безкоштовно: що реально є у 2026</a><p>Чесний огляд безкоштовних способів вести запис клієнтів для майстра краси: паперовий журнал, Google Календар і Таблиці, безкоштовні тарифи сервісів, пробні періоди і на що звернути увагу.</p></li></ul></div>
+<p class="meta" style="margin-top:32px"><a href="../" style="color:var(--sec)">Як працює онлайн-запис у Telegram →</a></p>
+</article>
+</div>
+<footer><div class="w">Нагадайка (Nahadaika), онлайн-запис і нагадування в Telegram · <a href="../blog/">Статті</a> · <a href="../about.html">Про проект</a> · <a href="https://t.me/nahadaika_bot">t.me/nahadaika_bot</a></div></footer>
+</body>
+</html>

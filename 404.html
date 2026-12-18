@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сторінку не знайдено — Нагадайка</title>
+<meta name="description" content="Такої сторінки немає. Перейдіть на головну або до статей.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Нагадайка">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="Сторінку не знайдено — Нагадайка">
+<meta property="og:description" content="Такої сторінки немає. Перейдіть на головну або до статей.">
+<meta property="og:image" content="https://web3ukrokit.github.io/nagadayka/og/home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://web3ukrokit.github.io/nagadayka/og/home.png">
+<link rel="icon" href="/nagadayka/favicon.ico" sizes="32x32">
+<link rel="icon" href="/nagadayka/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/nagadayka/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f4ee;--card:#fdfbf7;--raised:#efe9df;--ink:#1f1b16;--sec:#5e554a;--mute:#7b7266;
+  --line:rgba(31,27,22,.09);--accent:#b5503c;--accent-ink:#b5503c;--on-accent:#fff;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --sans:Onest,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+.t{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:.92em}
+
+nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:17px;text-decoration:none}
+.logo svg{width:20px;height:20px;stroke:var(--accent-ink);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.navlink{display:inline-block;padding:6px 0;font-size:15px;font-weight:500;text-decoration:none;color:var(--sec);transition:color .15s var(--ease)}
+.navr{display:flex;gap:24px;align-items:center}
+.navlink:hover{color:var(--ink)}
+
+.btn{display:inline-flex;align-items:center;height:48px;padding:0 20px;border-radius:10px;font:500 16px/1 var(--sans);text-decoration:none;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,.navlink:focus-visible,summary:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px}
+.primary{background:var(--accent);color:var(--on-accent)}
+.primary:hover{background:#a24734}
+.secondary{background:var(--raised);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.secondary:hover{background:var(--card)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center;min-height:min(calc(100svh - 64px),840px);padding:32px 0 64px}
+h1{font-variant-numeric:tabular-nums;font-weight:500;font-size:clamp(40px,5.6vw,64px);line-height:1.04;letter-spacing:-.03em;margin:0 0 24px;max-width:14ch}
+.eyebrow{font-size:15px;color:var(--mute);margin:0 0 16px}
+.lead{font-size:19px;line-height:1.55;color:var(--sec);max-width:36rem;margin:0 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.note{margin:16px 0 0;font-size:14px;color:var(--mute)}
+.phone{justify-self:end;width:min(360px,100%);aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:var(--raised);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.phone video{display:block;width:100%;height:100%;object-fit:cover}
+
+section{padding:96px 0}
+h2{font-weight:500;font-size:clamp(30px,3.6vw,40px);line-height:1.12;letter-spacing:-.02em;margin:0 0 16px}
+.sub{color:var(--sec);max-width:36rem;margin:0 0 48px;font-size:17px}
+
+.offer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px;padding:24px 28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.offer p{margin:0;font-size:17px;color:var(--sec);max-width:40rem}
+.offer b{display:block;font-weight:500;color:var(--ink);font-size:20px;margin-bottom:4px}
+.offer a{font-weight:500;color:var(--accent-ink);text-decoration:none;white-space:nowrap}
+.offer a:hover{text-decoration:underline;text-underline-offset:4px}
+
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px}
+.why h3{font-weight:500;font-size:19px;margin:0 0 8px}
+.why p{margin:0;color:var(--sec)}
+
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:32px}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:16px}
+.steps .t{color:var(--accent-ink);padding-top:2px}
+.steps h3{font-weight:500;font-size:19px;margin:0 0 4px}
+.steps p{margin:0;color:var(--sec)}
+
+.day{border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line),0 8px 24px rgba(0,0,0,.06);padding:8px}
+.day header{display:flex;justify-content:space-between;align-items:baseline;padding:16px 16px 12px}
+.day header b{font-weight:500;font-size:17px}
+.day header span{font-size:13px;color:var(--mute)}
+.row{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;min-height:56px;padding:8px 16px;border-radius:8px}
+.row+.row{box-shadow:0 -1px 0 var(--line)}
+.row .t{color:var(--sec)}
+.row b{display:block;font-weight:500;font-size:15px}
+.row small{display:block;font-size:13px;color:var(--mute)}
+.st{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:6px;white-space:nowrap}
+.st i{width:6px;height:6px;border-radius:50%;background:var(--mute)}
+.st.ok{color:var(--ink)}.st.ok i{background:#4a9a6a}
+.row.new{background:var(--raised)}
+.st.nw i{background:var(--accent-ink)}
+
+.price{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px}
+.plan{padding:28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.plan.main{box-shadow:inset 0 0 0 1px var(--accent-ink)}
+.plan h3{font-weight:500;font-size:16px;color:var(--sec);margin:0 0 16px}
+.fig{font-weight:500;font-size:40px;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:0 0 16px}
+.fig small{font-size:16px;color:var(--mute);letter-spacing:0;font-weight:400}
+.plan p{margin:0;color:var(--sec);font-size:15px}
+
+.faq{max-width:760px}
+details{box-shadow:0 1px 0 var(--line);padding:20px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px;font-weight:500;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary svg{flex:none;width:18px;height:18px;stroke:var(--mute);fill:none;stroke-width:1.5;margin-top:4px;transition:transform .18s var(--ease)}
+details[open] summary svg{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--sec);max-width:40rem}
+
+.final{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.final p{margin:0;color:var(--sec);max-width:32rem}
+footer{padding:32px 0;font-size:14px;color:var(--mute);box-shadow:0 -1px 0 var(--line)}
+footer a{display:inline-block;padding:4px 0;text-decoration:none;color:var(--sec)}
+footer a:hover{color:var(--ink)}
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px;max-width:1000px}
+.who h3{font-weight:500;font-size:19px;margin:0 0 8px}
+.who ul{margin:0;padding-left:20px;color:var(--sec)}.who li{margin:6px 0}
+.who p{margin:0 0 12px;color:var(--sec)}
+.who a{color:var(--accent-ink);text-underline-offset:3px}
+.arts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 64px;max-width:1000px}
+.arts li{box-shadow:0 1px 0 var(--line);padding:14px 0}
+.arts a{color:var(--ink);text-decoration:none;font-weight:500}.arts a:hover{color:var(--accent-ink)}
+
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;gap:48px;min-height:0;padding:48px 0 64px}
+  h1{font-size:40px;max-width:none}
+  .lead{font-size:18px}
+  .phone{justify-self:center;width:min(320px,100%)}
+  section{padding:72px 0}
+  .why,.how,.who{grid-template-columns:1fr;gap:32px 0}
+  .arts{grid-template-columns:1fr}
+  .price{grid-template-columns:1fr}
+  .day header span{display:none}
+}
+@media(max-width:480px){.navr{gap:16px}.navr .opt{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.crumbs{font-size:14px;color:var(--mute);margin:32px 0 16px}.crumbs a{color:var(--sec);text-decoration:none}
+article{max-width:720px;padding:0 0 64px}
+article h1{font-size:clamp(32px,4.4vw,48px);max-width:none;margin-bottom:16px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 32px}
+article .answer{font-size:19px;line-height:1.6;color:var(--ink);margin:0 0 32px;padding:0 0 28px;box-shadow:0 1px 0 var(--line)}
+article h2{font-size:26px;margin:48px 0 12px}
+article h3{font-weight:500;font-size:19px;margin:28px 0 8px}
+article p,article li{font-size:17px;line-height:1.7;color:var(--ink)}
+article ul,article ol{padding-left:22px}article li{margin:6px 0}
+article a{color:var(--accent-ink);text-underline-offset:3px}
+article b{font-weight:600}
+blockquote,.tpl{margin:16px 0;padding:16px 20px;border-radius:12px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font-size:16px;line-height:1.7;color:var(--ink)}
+blockquote{font-family:var(--sans)}
+.cta{margin:56px 0 0;padding:24px 28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+.cta p{margin:0;color:var(--sec);font-size:16px;max-width:30rem}.cta b{display:block;color:var(--ink);font-weight:500;font-size:18px;margin-bottom:4px}
+.cta p a{color:var(--sec)}
+.more{margin:48px 0 0}.more h2{font-size:22px;margin:0 0 12px}
+.list{list-style:none;padding:0;margin:0;max-width:760px}
+.list li{box-shadow:0 1px 0 var(--line);padding:20px 0}
+.list a{text-decoration:none;font-weight:500;font-size:19px;color:var(--ink)}.list a:hover{color:var(--accent-ink)}
+.list p{margin:6px 0 0;color:var(--sec);font-size:15px}
+</style>
+</head>
+<body>
+<div class="w">
+<nav>
+  <a class="logo" href="/nagadayka/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Нагадайка</a>
+  <div class="navr"><a class="navlink" href="/nagadayka/blog/">Статті</a><a class="navlink opt" href="/nagadayka/about.html">Про проект</a><a class="navlink" href="https://t.me/nahadaika_bot">Відкрити бота</a></div>
+</nav>
+<article style="padding-top:48px">
+<h1>Сторінку не знайдено</h1>
+<p class="answer">Можливо, адреса змінилась або в ній помилка. Ось куди можна перейти.</p>
+<ul>
+<li><a href="/nagadayka/">Головна: онлайн-запис у Telegram для майстрів</a></li>
+<li><a href="/nagadayka/blog/">Усі статті для майстрів</a></li>
+<li><a href="https://t.me/nahadaika_bot">Бот @nahadaika_bot</a></li>
+</ul>
+<h2>Популярні статті</h2>
+<ul><li><a href="/nagadayka/blog/nevyavky.html">Як зменшити неявки клієнтів: 5 способів для майстра</a></li><li><a href="/nagadayka/blog/altegio-booksy-telegram.html">Altegio, Booksy чи бот у Telegram: що обрати майстру-одиночці</a></li><li><a href="/nagadayka/blog/shapka-instagram.html">Як оформити шапку Instagram майстру, щоб клієнти записувались</a></li><li><a href="/nagadayka/blog/nahaduvannia-shablony.html">Шаблони нагадувань клієнтам про запис (можна копіювати)</a></li><li><a href="/nagadayka/blog/zapys-v-direct.html">Запис у Direct: чому губляться клієнти і як це виправити</a></li></ul>
+</article>
+</div>
+<footer><div class="w">Нагадайка (Nahadaika), онлайн-запис і нагадування в Telegram · <a href="/nagadayka/blog/">Статті</a> · <a href="/nagadayka/about.html">Про проект</a> · <a href="https://t.me/nahadaika_bot">t.me/nahadaika_bot</a></div></footer>
+</body>
+</html>

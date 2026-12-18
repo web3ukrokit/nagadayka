@@ -8,12 +8,19 @@
 <meta name="description" content="Практичні поради, як оформити шапку профілю Instagram майстру краси: ім&#x27;я профілю, опис, адреса, посилання на запис і актуальні сторіз.">
 <link rel="canonical" href="https://web3ukrokit.github.io/nagadayka/blog/shapka-instagram.html">
 <meta property="og:type" content="article">
+<meta property="og:site_name" content="Нагадайка">
+<meta property="og:locale" content="uk_UA">
 <meta property="og:title" content="Як оформити шапку Instagram майстру, щоб клієнти записувались — Нагадайка">
 <meta property="og:description" content="Практичні поради, як оформити шапку профілю Instagram майстру краси: ім&#x27;я профілю, опис, адреса, посилання на запис і актуальні сторіз.">
 <meta property="og:url" content="https://web3ukrokit.github.io/nagadayka/blog/shapka-instagram.html">
-<meta property="og:image" content="https://web3ukrokit.github.io/nagadayka/poster.jpg">
-<meta property="og:locale" content="uk_UA">
+<meta property="og:image" content="https://web3ukrokit.github.io/nagadayka/og/shapka-instagram.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://web3ukrokit.github.io/nagadayka/og/shapka-instagram.png">
+<link rel="icon" href="/nagadayka/favicon.ico" sizes="32x32">
+<link rel="icon" href="/nagadayka/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/nagadayka/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -33,7 +40,8 @@ a{color:inherit}
 nav{display:flex;justify-content:space-between;align-items:center;height:64px}
 .logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:17px;text-decoration:none}
 .logo svg{width:20px;height:20px;stroke:var(--accent-ink);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.navlink{font-size:15px;font-weight:500;text-decoration:none;color:var(--sec);transition:color .15s var(--ease)}
+.navlink{display:inline-block;padding:6px 0;font-size:15px;font-weight:500;text-decoration:none;color:var(--sec);transition:color .15s var(--ease)}
+.navr{display:flex;gap:24px;align-items:center}
 .navlink:hover{color:var(--ink)}
 
 .btn{display:inline-flex;align-items:center;height:48px;padding:0 20px;border-radius:10px;font:500 16px/1 var(--sans);text-decoration:none;transition:background-color .15s var(--ease),transform .12s var(--ease)}
@@ -46,6 +54,7 @@ nav{display:flex;justify-content:space-between;align-items:center;height:64px}
 
 .hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center;min-height:min(calc(100svh - 64px),840px);padding:32px 0 64px}
 h1{font-variant-numeric:tabular-nums;font-weight:500;font-size:clamp(40px,5.6vw,64px);line-height:1.04;letter-spacing:-.03em;margin:0 0 24px;max-width:14ch}
+.eyebrow{font-size:15px;color:var(--mute);margin:0 0 16px}
 .lead{font-size:19px;line-height:1.55;color:var(--sec);max-width:36rem;margin:0 0 32px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .note{margin:16px 0 0;font-size:14px;color:var(--mute)}
@@ -107,7 +116,16 @@ details p{margin:12px 0 0;color:var(--sec);max-width:40rem}
 .final{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
 .final p{margin:0;color:var(--sec);max-width:32rem}
 footer{padding:32px 0;font-size:14px;color:var(--mute);box-shadow:0 -1px 0 var(--line)}
-footer a{text-decoration:none;color:var(--sec)}
+footer a{display:inline-block;padding:4px 0;text-decoration:none;color:var(--sec)}
+footer a:hover{color:var(--ink)}
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px;max-width:1000px}
+.who h3{font-weight:500;font-size:19px;margin:0 0 8px}
+.who ul{margin:0;padding-left:20px;color:var(--sec)}.who li{margin:6px 0}
+.who p{margin:0 0 12px;color:var(--sec)}
+.who a{color:var(--accent-ink);text-underline-offset:3px}
+.arts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 64px;max-width:1000px}
+.arts li{box-shadow:0 1px 0 var(--line);padding:14px 0}
+.arts a{color:var(--ink);text-decoration:none;font-weight:500}.arts a:hover{color:var(--accent-ink)}
 
 @media(max-width:860px){
   .hero{grid-template-columns:1fr;gap:48px;min-height:0;padding:48px 0 64px}
@@ -115,16 +133,19 @@ footer a{text-decoration:none;color:var(--sec)}
   .lead{font-size:18px}
   .phone{justify-self:center;width:min(320px,100%)}
   section{padding:72px 0}
-  .why,.how{grid-template-columns:1fr;gap:32px 0}
+  .why,.how,.who{grid-template-columns:1fr;gap:32px 0}
+  .arts{grid-template-columns:1fr}
   .price{grid-template-columns:1fr}
   .day header span{display:none}
 }
+@media(max-width:480px){.navr{gap:16px}.navr .opt{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 .crumbs{font-size:14px;color:var(--mute);margin:32px 0 16px}.crumbs a{color:var(--sec);text-decoration:none}
 article{max-width:720px;padding:0 0 64px}
 article h1{font-size:clamp(32px,4.4vw,48px);max-width:none;margin-bottom:16px}
-.meta{color:var(--mute);font-size:14px;margin:0 0 40px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 32px}
+article .answer{font-size:19px;line-height:1.6;color:var(--ink);margin:0 0 32px;padding:0 0 28px;box-shadow:0 1px 0 var(--line)}
 article h2{font-size:26px;margin:48px 0 12px}
 article h3{font-weight:500;font-size:19px;margin:28px 0 8px}
 article p,article li{font-size:17px;line-height:1.7;color:var(--ink)}
@@ -135,25 +156,27 @@ blockquote,.tpl{margin:16px 0;padding:16px 20px;border-radius:12px;background:va
 blockquote{font-family:var(--sans)}
 .cta{margin:56px 0 0;padding:24px 28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
 .cta p{margin:0;color:var(--sec);font-size:16px;max-width:30rem}.cta b{display:block;color:var(--ink);font-weight:500;font-size:18px;margin-bottom:4px}
+.cta p a{color:var(--sec)}
 .more{margin:48px 0 0}.more h2{font-size:22px;margin:0 0 12px}
 .list{list-style:none;padding:0;margin:0;max-width:760px}
 .list li{box-shadow:0 1px 0 var(--line);padding:20px 0}
 .list a{text-decoration:none;font-weight:500;font-size:19px;color:var(--ink)}.list a:hover{color:var(--accent-ink)}
 .list p{margin:6px 0 0;color:var(--sec);font-size:15px}
-.navr{display:flex;gap:24px;align-items:center}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Як оформити шапку Instagram майстру, щоб клієнти записувались", "description": "Практичні поради, як оформити шапку профілю Instagram майстру краси: ім'я профілю, опис, адреса, посилання на запис і актуальні сторіз.", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "uk", "image": "https://web3ukrokit.github.io/nagadayka/poster.jpg", "mainEntityOfPage": "https://web3ukrokit.github.io/nagadayka/blog/shapka-instagram.html", "author": {"@type": "Organization", "name": "Нагадайка", "url": "https://web3ukrokit.github.io/nagadayka/"}, "publisher": {"@type": "Organization", "name": "Нагадайка", "url": "https://web3ukrokit.github.io/nagadayka/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Як оформити шапку Instagram майстру, щоб клієнти записувались", "description": "Практичні поради, як оформити шапку профілю Instagram майстру краси: ім'я профілю, опис, адреса, посилання на запис і актуальні сторіз.", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "uk", "image": {"@type": "ImageObject", "url": "https://web3ukrokit.github.io/nagadayka/og/shapka-instagram.png", "width": 1200, "height": 630}, "mainEntityOfPage": "https://web3ukrokit.github.io/nagadayka/blog/shapka-instagram.html", "author": {"@type": "Organization", "name": "Нагадайка", "url": "https://web3ukrokit.github.io/nagadayka/"}, "publisher": {"@type": "Organization", "@id": "https://web3ukrokit.github.io/nagadayka/#org", "name": "Нагадайка", "alternateName": ["Nahadaika", "Nagadayka"], "url": "https://web3ukrokit.github.io/nagadayka/", "logo": {"@type": "ImageObject", "url": "https://web3ukrokit.github.io/nagadayka/icon-512.png", "width": 512, "height": 512}, "sameAs": ["https://t.me/nahadaika_bot"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Головна", "item": "https://web3ukrokit.github.io/nagadayka/"}, {"@type": "ListItem", "position": 2, "name": "Статті", "item": "https://web3ukrokit.github.io/nagadayka/blog/"}, {"@type": "ListItem", "position": 3, "name": "Як оформити шапку Instagram майстру, щоб клієнти записувались", "item": "https://web3ukrokit.github.io/nagadayka/blog/shapka-instagram.html"}]}</script>
 </head>
 <body>
 <div class="w">
 <nav>
-  <a class="logo" href=".././"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Нагадайка</a>
-  <div class="navr"><a class="navlink" href="../blog/">Статті</a><a class="navlink" href="https://t.me/nahadaika_bot">Відкрити бота</a></div>
+  <a class="logo" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Нагадайка</a>
+  <div class="navr"><a class="navlink" href="../blog/">Статті</a><a class="navlink opt" href="../about.html">Про проект</a><a class="navlink" href="https://t.me/nahadaika_bot">Відкрити бота</a></div>
 </nav>
 <p class="crumbs"><a href="../">Головна</a> / <a href="./">Статті</a></p>
 <article>
 <h1>Як оформити шапку Instagram майстру, щоб клієнти записувались</h1>
 <p class="meta">Оновлено 18 грудня 2026</p>
+<p class="answer">Шапка Instagram майстра має за кілька секунд відповісти на три питання: що ви робите, де ви працюєте і як записатись. Для цього в імені профілю вкажіть послугу й місто, в описі — свою спеціалізацію й адресу, а в кінці — один заклик до дії та посилання на онлайн-запис.</p>
 <p>Шапка профілю — перше, що бачить людина, яка прийшла з реклами, рекомендації чи пошуку. За кілька секунд вона вирішує, чи писати вам. Від шапки залежить, чи стане перегляд профілю записом. Нижче — що варто в ній мати і чого краще уникати.</p>
 
 <h2>Ім'я профілю: послуга і місто</h2>
@@ -217,11 +240,11 @@ blockquote{font-family:var(--sans)}
 <h2>Оновлюйте шапку разом із бізнесом</h2>
 <p>Окремо подумайте про фото профілю. Маленьке кругле зображення погано передає дрібні деталі, тому логотип із тонким текстом там не читається. Краще ваше обличчя або одна чітка робота крупним планом, що добре видно навіть у списку повідомлень. Люди охочіше записуються до майстра, якого бачать.</p>
 <p>Шапку варто переглядати раз на кілька місяців. Змінились ціни, з'явилась нова послуга, переїхали в інший кабінет — усе це має одразу потрапляти в профіль. Застарілий опис викликає недовіру, навіть якщо роботи на фото чудові.</p>
-<div class="cta"><p><b>Запис і нагадування без листування</b>Нагадайка — онлайн-запис у Telegram для майстрів. Клієнт сам обирає час, бот нагадує про візит. 14 днів безкоштовно</p><a class="btn primary" href="https://t.me/nahadaika_bot">Спробувати</a></div>
-<div class="more"><h2>Читайте також</h2><ul class="list"><li><a href="zapys-v-direct.html">Запис у Direct: чому губляться клієнти і як це виправити</a><p>Чому запис через Direct в Instagram втрачає клієнтів: відповіді із запізненням, загублені повідомлення, домовленості без підтвердження. І що з цим зробити.</p></li><li><a href="nevyavky.html">Як зменшити неявки клієнтів: 5 способів для майстра</a><p>П&#x27;ять практичних способів зменшити кількість клієнтів, які не приходять на запис: нагадування, підтвердження, простий перенос, передоплата і правила запису.</p></li></ul></div>
-<p class="meta" style="margin-top:32px"><a href="../" style="color:var(--sec)">Як працює Нагадайка →</a></p>
+<div class="cta"><p><b>Запис і нагадування без листування</b>Нагадайка — <a href="../">онлайн-запис у Telegram</a> для майстрів. Клієнт сам обирає час, бот нагадує про візит. 14 днів безкоштовно</p><a class="btn primary" href="https://t.me/nahadaika_bot">Спробувати</a></div>
+<div class="more"><h2>Читайте також</h2><ul class="list"><li><a href="zapys-v-direct.html">Запис у Direct: чому губляться клієнти і як це виправити</a><p>Чому запис через Direct в Instagram втрачає клієнтів: відповіді із запізненням, загублені повідомлення, домовленості без підтвердження. І що з цим зробити.</p></li><li><a href="nahaduvannia-shablony.html">Шаблони нагадувань клієнтам про запис (можна копіювати)</a><p>Готові тексти нагадувань для майстрів краси: підтвердження запису, нагадування за день і за дві години, перенос, неявка і повернення клієнта. Можна копіювати й адаптувати.</p></li><li><a href="telegram-bot-dlia-zapysu.html">Telegram-бот для запису клієнтів: як це працює і кому підходить</a><p>Як працює Telegram-бот для запису клієнтів: що бачить клієнт, що отримує майстер, як влаштовані нагадування, перенос і лист очікування, і кому такий формат підходить, а кому ні.</p></li></ul></div>
+<p class="meta" style="margin-top:32px"><a href="../" style="color:var(--sec)">Як працює онлайн-запис у Telegram →</a></p>
 </article>
 </div>
-<footer><div class="w">Нагадайка, онлайн-запис і нагадування в Telegram · <a href="../blog/">Статті</a> · <a href="https://t.me/nahadaika_bot">t.me/nahadaika_bot</a></div></footer>
+<footer><div class="w">Нагадайка (Nahadaika), онлайн-запис і нагадування в Telegram · <a href="../blog/">Статті</a> · <a href="../about.html">Про проект</a> · <a href="https://t.me/nahadaika_bot">t.me/nahadaika_bot</a></div></footer>
 </body>
 </html>

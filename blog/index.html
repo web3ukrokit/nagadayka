@@ -5,15 +5,22 @@
 <meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Статті для майстрів краси — Нагадайка</title>
-<meta name="description" content="Практичні статті для майстрів краси: як зменшити неявки, оформити шапку Instagram, вести запис клієнтів і нагадувати про візит.">
+<meta name="description" content="Практичні статті для майстрів краси: як вести запис клієнтів, зменшити неявки, брати передоплату, оформити шапку Instagram і нагадувати про візит.">
 <link rel="canonical" href="https://web3ukrokit.github.io/nagadayka/blog/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Статті для майстрів краси — Нагадайка">
-<meta property="og:description" content="Практичні статті для майстрів краси: як зменшити неявки, оформити шапку Instagram, вести запис клієнтів і нагадувати про візит.">
-<meta property="og:url" content="https://web3ukrokit.github.io/nagadayka/blog/">
-<meta property="og:image" content="https://web3ukrokit.github.io/nagadayka/poster.jpg">
+<meta property="og:site_name" content="Нагадайка">
 <meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="Статті для майстрів краси — Нагадайка">
+<meta property="og:description" content="Практичні статті для майстрів краси: як вести запис клієнтів, зменшити неявки, брати передоплату, оформити шапку Instagram і нагадувати про візит.">
+<meta property="og:url" content="https://web3ukrokit.github.io/nagadayka/blog/">
+<meta property="og:image" content="https://web3ukrokit.github.io/nagadayka/og/blog.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://web3ukrokit.github.io/nagadayka/og/blog.png">
+<link rel="icon" href="/nagadayka/favicon.ico" sizes="32x32">
+<link rel="icon" href="/nagadayka/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/nagadayka/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -33,7 +40,8 @@ a{color:inherit}
 nav{display:flex;justify-content:space-between;align-items:center;height:64px}
 .logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:17px;text-decoration:none}
 .logo svg{width:20px;height:20px;stroke:var(--accent-ink);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.navlink{font-size:15px;font-weight:500;text-decoration:none;color:var(--sec);transition:color .15s var(--ease)}
+.navlink{display:inline-block;padding:6px 0;font-size:15px;font-weight:500;text-decoration:none;color:var(--sec);transition:color .15s var(--ease)}
+.navr{display:flex;gap:24px;align-items:center}
 .navlink:hover{color:var(--ink)}
 
 .btn{display:inline-flex;align-items:center;height:48px;padding:0 20px;border-radius:10px;font:500 16px/1 var(--sans);text-decoration:none;transition:background-color .15s var(--ease),transform .12s var(--ease)}
@@ -46,6 +54,7 @@ nav{display:flex;justify-content:space-between;align-items:center;height:64px}
 
 .hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center;min-height:min(calc(100svh - 64px),840px);padding:32px 0 64px}
 h1{font-variant-numeric:tabular-nums;font-weight:500;font-size:clamp(40px,5.6vw,64px);line-height:1.04;letter-spacing:-.03em;margin:0 0 24px;max-width:14ch}
+.eyebrow{font-size:15px;color:var(--mute);margin:0 0 16px}
 .lead{font-size:19px;line-height:1.55;color:var(--sec);max-width:36rem;margin:0 0 32px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .note{margin:16px 0 0;font-size:14px;color:var(--mute)}
@@ -107,7 +116,16 @@ details p{margin:12px 0 0;color:var(--sec);max-width:40rem}
 .final{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
 .final p{margin:0;color:var(--sec);max-width:32rem}
 footer{padding:32px 0;font-size:14px;color:var(--mute);box-shadow:0 -1px 0 var(--line)}
-footer a{text-decoration:none;color:var(--sec)}
+footer a{display:inline-block;padding:4px 0;text-decoration:none;color:var(--sec)}
+footer a:hover{color:var(--ink)}
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px;max-width:1000px}
+.who h3{font-weight:500;font-size:19px;margin:0 0 8px}
+.who ul{margin:0;padding-left:20px;color:var(--sec)}.who li{margin:6px 0}
+.who p{margin:0 0 12px;color:var(--sec)}
+.who a{color:var(--accent-ink);text-underline-offset:3px}
+.arts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 64px;max-width:1000px}
+.arts li{box-shadow:0 1px 0 var(--line);padding:14px 0}
+.arts a{color:var(--ink);text-decoration:none;font-weight:500}.arts a:hover{color:var(--accent-ink)}
 
 @media(max-width:860px){
   .hero{grid-template-columns:1fr;gap:48px;min-height:0;padding:48px 0 64px}
@@ -115,16 +133,19 @@ footer a{text-decoration:none;color:var(--sec)}
   .lead{font-size:18px}
   .phone{justify-self:center;width:min(320px,100%)}
   section{padding:72px 0}
-  .why,.how{grid-template-columns:1fr;gap:32px 0}
+  .why,.how,.who{grid-template-columns:1fr;gap:32px 0}
+  .arts{grid-template-columns:1fr}
   .price{grid-template-columns:1fr}
   .day header span{display:none}
 }
+@media(max-width:480px){.navr{gap:16px}.navr .opt{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 .crumbs{font-size:14px;color:var(--mute);margin:32px 0 16px}.crumbs a{color:var(--sec);text-decoration:none}
 article{max-width:720px;padding:0 0 64px}
 article h1{font-size:clamp(32px,4.4vw,48px);max-width:none;margin-bottom:16px}
-.meta{color:var(--mute);font-size:14px;margin:0 0 40px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 32px}
+article .answer{font-size:19px;line-height:1.6;color:var(--ink);margin:0 0 32px;padding:0 0 28px;box-shadow:0 1px 0 var(--line)}
 article h2{font-size:26px;margin:48px 0 12px}
 article h3{font-weight:500;font-size:19px;margin:28px 0 8px}
 article p,article li{font-size:17px;line-height:1.7;color:var(--ink)}
@@ -135,28 +156,30 @@ blockquote,.tpl{margin:16px 0;padding:16px 20px;border-radius:12px;background:va
 blockquote{font-family:var(--sans)}
 .cta{margin:56px 0 0;padding:24px 28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
 .cta p{margin:0;color:var(--sec);font-size:16px;max-width:30rem}.cta b{display:block;color:var(--ink);font-weight:500;font-size:18px;margin-bottom:4px}
+.cta p a{color:var(--sec)}
 .more{margin:48px 0 0}.more h2{font-size:22px;margin:0 0 12px}
 .list{list-style:none;padding:0;margin:0;max-width:760px}
 .list li{box-shadow:0 1px 0 var(--line);padding:20px 0}
 .list a{text-decoration:none;font-weight:500;font-size:19px;color:var(--ink)}.list a:hover{color:var(--accent-ink)}
 .list p{margin:6px 0 0;color:var(--sec);font-size:15px}
-.navr{display:flex;gap:24px;align-items:center}
 </style>
-
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Blog", "@id": "https://web3ukrokit.github.io/nagadayka/blog/#blog", "name": "Статті для майстрів краси", "url": "https://web3ukrokit.github.io/nagadayka/blog/", "inLanguage": "uk", "publisher": {"@type": "Organization", "@id": "https://web3ukrokit.github.io/nagadayka/#org", "name": "Нагадайка", "alternateName": ["Nahadaika", "Nagadayka"], "url": "https://web3ukrokit.github.io/nagadayka/", "logo": {"@type": "ImageObject", "url": "https://web3ukrokit.github.io/nagadayka/icon-512.png", "width": 512, "height": 512}, "sameAs": ["https://t.me/nahadaika_bot"]}, "blogPost": [{"@type": "BlogPosting", "headline": "Як зменшити неявки клієнтів: 5 способів для майстра", "url": "https://web3ukrokit.github.io/nagadayka/blog/nevyavky.html", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "image": "https://web3ukrokit.github.io/nagadayka/og/nevyavky.png", "author": {"@id": "https://web3ukrokit.github.io/nagadayka/#org"}}, {"@type": "BlogPosting", "headline": "Altegio, Booksy чи бот у Telegram: що обрати майстру-одиночці", "url": "https://web3ukrokit.github.io/nagadayka/blog/altegio-booksy-telegram.html", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "image": "https://web3ukrokit.github.io/nagadayka/og/altegio-booksy-telegram.png", "author": {"@id": "https://web3ukrokit.github.io/nagadayka/#org"}}, {"@type": "BlogPosting", "headline": "Як оформити шапку Instagram майстру, щоб клієнти записувались", "url": "https://web3ukrokit.github.io/nagadayka/blog/shapka-instagram.html", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "image": "https://web3ukrokit.github.io/nagadayka/og/shapka-instagram.png", "author": {"@id": "https://web3ukrokit.github.io/nagadayka/#org"}}, {"@type": "BlogPosting", "headline": "Шаблони нагадувань клієнтам про запис (можна копіювати)", "url": "https://web3ukrokit.github.io/nagadayka/blog/nahaduvannia-shablony.html", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "image": "https://web3ukrokit.github.io/nagadayka/og/nahaduvannia-shablony.png", "author": {"@id": "https://web3ukrokit.github.io/nagadayka/#org"}}, {"@type": "BlogPosting", "headline": "Запис у Direct: чому губляться клієнти і як це виправити", "url": "https://web3ukrokit.github.io/nagadayka/blog/zapys-v-direct.html", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "image": "https://web3ukrokit.github.io/nagadayka/og/zapys-v-direct.png", "author": {"@id": "https://web3ukrokit.github.io/nagadayka/#org"}}, {"@type": "BlogPosting", "headline": "Програма для запису клієнтів безкоштовно: що реально є у 2026", "url": "https://web3ukrokit.github.io/nagadayka/blog/programa-dlia-zapysu-bezkoshtovno.html", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "image": "https://web3ukrokit.github.io/nagadayka/og/programa-dlia-zapysu-bezkoshtovno.png", "author": {"@id": "https://web3ukrokit.github.io/nagadayka/#org"}}, {"@type": "BlogPosting", "headline": "Telegram-бот для запису клієнтів: як це працює і кому підходить", "url": "https://web3ukrokit.github.io/nagadayka/blog/telegram-bot-dlia-zapysu.html", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "image": "https://web3ukrokit.github.io/nagadayka/og/telegram-bot-dlia-zapysu.png", "author": {"@id": "https://web3ukrokit.github.io/nagadayka/#org"}}, {"@type": "BlogPosting", "headline": "Журнал запису клієнтів: папір, Google-таблиця чи бот", "url": "https://web3ukrokit.github.io/nagadayka/blog/zhurnal-zapysu-klientiv.html", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "image": "https://web3ukrokit.github.io/nagadayka/og/zhurnal-zapysu-klientiv.png", "author": {"@id": "https://web3ukrokit.github.io/nagadayka/#org"}}, {"@type": "BlogPosting", "headline": "Передоплата за манікюр: як брати і як говорити з клієнтами", "url": "https://web3ukrokit.github.io/nagadayka/blog/peredoplata-za-manikiur.html", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "image": "https://web3ukrokit.github.io/nagadayka/og/peredoplata-za-manikiur.png", "author": {"@id": "https://web3ukrokit.github.io/nagadayka/#org"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Статті для майстрів краси", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://web3ukrokit.github.io/nagadayka/blog/nevyavky.html", "name": "Як зменшити неявки клієнтів: 5 способів для майстра"}, {"@type": "ListItem", "position": 2, "url": "https://web3ukrokit.github.io/nagadayka/blog/altegio-booksy-telegram.html", "name": "Altegio, Booksy чи бот у Telegram: що обрати майстру-одиночці"}, {"@type": "ListItem", "position": 3, "url": "https://web3ukrokit.github.io/nagadayka/blog/shapka-instagram.html", "name": "Як оформити шапку Instagram майстру, щоб клієнти записувались"}, {"@type": "ListItem", "position": 4, "url": "https://web3ukrokit.github.io/nagadayka/blog/nahaduvannia-shablony.html", "name": "Шаблони нагадувань клієнтам про запис (можна копіювати)"}, {"@type": "ListItem", "position": 5, "url": "https://web3ukrokit.github.io/nagadayka/blog/zapys-v-direct.html", "name": "Запис у Direct: чому губляться клієнти і як це виправити"}, {"@type": "ListItem", "position": 6, "url": "https://web3ukrokit.github.io/nagadayka/blog/programa-dlia-zapysu-bezkoshtovno.html", "name": "Програма для запису клієнтів безкоштовно: що реально є у 2026"}, {"@type": "ListItem", "position": 7, "url": "https://web3ukrokit.github.io/nagadayka/blog/telegram-bot-dlia-zapysu.html", "name": "Telegram-бот для запису клієнтів: як це працює і кому підходить"}, {"@type": "ListItem", "position": 8, "url": "https://web3ukrokit.github.io/nagadayka/blog/zhurnal-zapysu-klientiv.html", "name": "Журнал запису клієнтів: папір, Google-таблиця чи бот"}, {"@type": "ListItem", "position": 9, "url": "https://web3ukrokit.github.io/nagadayka/blog/peredoplata-za-manikiur.html", "name": "Передоплата за манікюр: як брати і як говорити з клієнтами"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Головна", "item": "https://web3ukrokit.github.io/nagadayka/"}, {"@type": "ListItem", "position": 2, "name": "Статті", "item": "https://web3ukrokit.github.io/nagadayka/blog/"}]}</script>
 </head>
 <body>
 <div class="w">
 <nav>
-  <a class="logo" href=".././"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Нагадайка</a>
-  <div class="navr"><a class="navlink" href="../blog/">Статті</a><a class="navlink" href="https://t.me/nahadaika_bot">Відкрити бота</a></div>
+  <a class="logo" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Нагадайка</a>
+  <div class="navr"><a class="navlink" href="../blog/">Статті</a><a class="navlink opt" href="../about.html">Про проект</a><a class="navlink" href="https://t.me/nahadaika_bot">Відкрити бота</a></div>
 </nav>
 <p class="crumbs"><a href="../">Головна</a></p>
 <article style="max-width:760px">
 <h1>Статті для майстрів</h1>
 <p class="meta">Як вести запис, нагадувати клієнтам і менше часу проводити в листуванні</p>
-<ul class="list"><li><a href="nevyavky.html">Як зменшити неявки клієнтів: 5 способів для майстра</a><p>П&#x27;ять практичних способів зменшити кількість клієнтів, які не приходять на запис: нагадування, підтвердження, простий перенос, передоплата і правила запису.</p></li><li><a href="altegio-booksy-telegram.html">Altegio, Booksy чи бот у Telegram: що обрати майстру-одиночці</a><p>Порівняння трьох підходів до онлайн-запису для майстра, який працює сам: повноцінні CRM на кшталт Altegio, маркетплейси на кшталт Booksy і запис через бота в Telegram.</p></li><li><a href="shapka-instagram.html">Як оформити шапку Instagram майстру, щоб клієнти записувались</a><p>Практичні поради, як оформити шапку профілю Instagram майстру краси: ім&#x27;я профілю, опис, адреса, посилання на запис і актуальні сторіз.</p></li><li><a href="nahaduvannia-shablony.html">Шаблони нагадувань клієнтам про запис (можна копіювати)</a><p>Готові тексти нагадувань для майстрів краси: підтвердження запису, нагадування за день і за дві години, перенос, неявка і повернення клієнта. Можна копіювати й адаптувати.</p></li><li><a href="zapys-v-direct.html">Запис у Direct: чому губляться клієнти і як це виправити</a><p>Чому запис через Direct в Instagram втрачає клієнтів: відповіді із запізненням, загублені повідомлення, домовленості без підтвердження. І що з цим зробити.</p></li></ul>
+<ul class="list"><li><a href="nevyavky.html">Як зменшити неявки клієнтів: 5 способів для майстра</a><p>П&#x27;ять практичних способів зменшити кількість клієнтів, які не приходять на запис: нагадування, підтвердження, простий перенос, передоплата і правила запису.</p></li><li><a href="altegio-booksy-telegram.html">Altegio, Booksy чи бот у Telegram: що обрати майстру-одиночці</a><p>Порівняння трьох підходів до онлайн-запису для майстра, який працює сам: повноцінні CRM на кшталт Altegio, маркетплейси на кшталт Booksy і запис через бота в Telegram.</p></li><li><a href="shapka-instagram.html">Як оформити шапку Instagram майстру, щоб клієнти записувались</a><p>Практичні поради, як оформити шапку профілю Instagram майстру краси: ім&#x27;я профілю, опис, адреса, посилання на запис і актуальні сторіз.</p></li><li><a href="nahaduvannia-shablony.html">Шаблони нагадувань клієнтам про запис (можна копіювати)</a><p>Готові тексти нагадувань для майстрів краси: підтвердження запису, нагадування за день і за дві години, перенос, неявка і повернення клієнта. Можна копіювати й адаптувати.</p></li><li><a href="zapys-v-direct.html">Запис у Direct: чому губляться клієнти і як це виправити</a><p>Чому запис через Direct в Instagram втрачає клієнтів: відповіді із запізненням, загублені повідомлення, домовленості без підтвердження. І що з цим зробити.</p></li><li><a href="programa-dlia-zapysu-bezkoshtovno.html">Програма для запису клієнтів безкоштовно: що реально є у 2026</a><p>Чесний огляд безкоштовних способів вести запис клієнтів для майстра краси: паперовий журнал, Google Календар і Таблиці, безкоштовні тарифи сервісів, пробні періоди і на що звернути увагу.</p></li><li><a href="telegram-bot-dlia-zapysu.html">Telegram-бот для запису клієнтів: як це працює і кому підходить</a><p>Як працює Telegram-бот для запису клієнтів: що бачить клієнт, що отримує майстер, як влаштовані нагадування, перенос і лист очікування, і кому такий формат підходить, а кому ні.</p></li><li><a href="zhurnal-zapysu-klientiv.html">Журнал запису клієнтів: папір, Google-таблиця чи бот</a><p>Як вести журнал запису клієнтів майстру краси: паперовий журнал, Google-таблиця або бот для запису. Що записувати, плюси й мінуси кожного варіанта і як перейти без втрати клієнтів.</p></li><li><a href="peredoplata-za-manikiur.html">Передоплата за манікюр: як брати і як говорити з клієнтами</a><p>Коли майстру манікюру варто брати передоплату, яку суму просити, як повертати або переносити її і що написати клієнтці, щоб це звучало спокійно й без образ. З готовими текстами.</p></li></ul>
 </article>
 </div>
-<footer><div class="w">Нагадайка, онлайн-запис і нагадування в Telegram · <a href="../blog/">Статті</a> · <a href="https://t.me/nahadaika_bot">t.me/nahadaika_bot</a></div></footer>
+<footer><div class="w">Нагадайка (Nahadaika), онлайн-запис і нагадування в Telegram · <a href="../blog/">Статті</a> · <a href="../about.html">Про проект</a> · <a href="https://t.me/nahadaika_bot">t.me/nahadaika_bot</a></div></footer>
 </body>
 </html>
