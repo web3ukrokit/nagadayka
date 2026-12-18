@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Запис у Direct: чому губляться клієнти і як це виправити — Нагадайка</title>
+<meta name="description" content="Чому запис через Direct в Instagram втрачає клієнтів: відповіді із запізненням, загублені повідомлення, домовленості без підтвердження. І що з цим зробити.">
+<link rel="canonical" href="https://web3ukrokit.github.io/nagadayka/blog/zapys-v-direct.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Запис у Direct: чому губляться клієнти і як це виправити — Нагадайка">
+<meta property="og:description" content="Чому запис через Direct в Instagram втрачає клієнтів: відповіді із запізненням, загублені повідомлення, домовленості без підтвердження. І що з цим зробити.">
+<meta property="og:url" content="https://web3ukrokit.github.io/nagadayka/blog/zapys-v-direct.html">
+<meta property="og:image" content="https://web3ukrokit.github.io/nagadayka/poster.jpg">
+<meta property="og:locale" content="uk_UA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f4ee;--card:#fdfbf7;--raised:#efe9df;--ink:#1f1b16;--sec:#5e554a;--mute:#7b7266;
+  --line:rgba(31,27,22,.09);--accent:#b5503c;--accent-ink:#b5503c;--on-accent:#fff;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --sans:Onest,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+.t{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:.92em}
+
+nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:17px;text-decoration:none}
+.logo svg{width:20px;height:20px;stroke:var(--accent-ink);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.navlink{font-size:15px;font-weight:500;text-decoration:none;color:var(--sec);transition:color .15s var(--ease)}
+.navlink:hover{color:var(--ink)}
+
+.btn{display:inline-flex;align-items:center;height:48px;padding:0 20px;border-radius:10px;font:500 16px/1 var(--sans);text-decoration:none;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,.navlink:focus-visible,summary:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px}
+.primary{background:var(--accent);color:var(--on-accent)}
+.primary:hover{background:#a24734}
+.secondary{background:var(--raised);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.secondary:hover{background:var(--card)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center;min-height:min(calc(100svh - 64px),840px);padding:32px 0 64px}
+h1{font-variant-numeric:tabular-nums;font-weight:500;font-size:clamp(40px,5.6vw,64px);line-height:1.04;letter-spacing:-.03em;margin:0 0 24px;max-width:14ch}
+.lead{font-size:19px;line-height:1.55;color:var(--sec);max-width:36rem;margin:0 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.note{margin:16px 0 0;font-size:14px;color:var(--mute)}
+.phone{justify-self:end;width:min(360px,100%);aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:var(--raised);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.phone video{display:block;width:100%;height:100%;object-fit:cover}
+
+section{padding:96px 0}
+h2{font-weight:500;font-size:clamp(30px,3.6vw,40px);line-height:1.12;letter-spacing:-.02em;margin:0 0 16px}
+.sub{color:var(--sec);max-width:36rem;margin:0 0 48px;font-size:17px}
+
+.offer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px;padding:24px 28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.offer p{margin:0;font-size:17px;color:var(--sec);max-width:40rem}
+.offer b{display:block;font-weight:500;color:var(--ink);font-size:20px;margin-bottom:4px}
+.offer a{font-weight:500;color:var(--accent-ink);text-decoration:none;white-space:nowrap}
+.offer a:hover{text-decoration:underline;text-underline-offset:4px}
+
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px}
+.why h3{font-weight:500;font-size:19px;margin:0 0 8px}
+.why p{margin:0;color:var(--sec)}
+
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:32px}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:16px}
+.steps .t{color:var(--accent-ink);padding-top:2px}
+.steps h3{font-weight:500;font-size:19px;margin:0 0 4px}
+.steps p{margin:0;color:var(--sec)}
+
+.day{border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line),0 8px 24px rgba(0,0,0,.06);padding:8px}
+.day header{display:flex;justify-content:space-between;align-items:baseline;padding:16px 16px 12px}
+.day header b{font-weight:500;font-size:17px}
+.day header span{font-size:13px;color:var(--mute)}
+.row{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;min-height:56px;padding:8px 16px;border-radius:8px}
+.row+.row{box-shadow:0 -1px 0 var(--line)}
+.row .t{color:var(--sec)}
+.row b{display:block;font-weight:500;font-size:15px}
+.row small{display:block;font-size:13px;color:var(--mute)}
+.st{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:6px;white-space:nowrap}
+.st i{width:6px;height:6px;border-radius:50%;background:var(--mute)}
+.st.ok{color:var(--ink)}.st.ok i{background:#4a9a6a}
+.row.new{background:var(--raised)}
+.st.nw i{background:var(--accent-ink)}
+
+.price{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px}
+.plan{padding:28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.plan.main{box-shadow:inset 0 0 0 1px var(--accent-ink)}
+.plan h3{font-weight:500;font-size:16px;color:var(--sec);margin:0 0 16px}
+.fig{font-weight:500;font-size:40px;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:0 0 16px}
+.fig small{font-size:16px;color:var(--mute);letter-spacing:0;font-weight:400}
+.plan p{margin:0;color:var(--sec);font-size:15px}
+
+.faq{max-width:760px}
+details{box-shadow:0 1px 0 var(--line);padding:20px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px;font-weight:500;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary svg{flex:none;width:18px;height:18px;stroke:var(--mute);fill:none;stroke-width:1.5;margin-top:4px;transition:transform .18s var(--ease)}
+details[open] summary svg{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--sec);max-width:40rem}
+
+.final{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.final p{margin:0;color:var(--sec);max-width:32rem}
+footer{padding:32px 0;font-size:14px;color:var(--mute);box-shadow:0 -1px 0 var(--line)}
+footer a{text-decoration:none;color:var(--sec)}
+
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;gap:48px;min-height:0;padding:48px 0 64px}
+  h1{font-size:40px;max-width:none}
+  .lead{font-size:18px}
+  .phone{justify-self:center;width:min(320px,100%)}
+  section{padding:72px 0}
+  .why,.how{grid-template-columns:1fr;gap:32px 0}
+  .price{grid-template-columns:1fr}
+  .day header span{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.crumbs{font-size:14px;color:var(--mute);margin:32px 0 16px}.crumbs a{color:var(--sec);text-decoration:none}
+article{max-width:720px;padding:0 0 64px}
+article h1{font-size:clamp(32px,4.4vw,48px);max-width:none;margin-bottom:16px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 40px}
+article h2{font-size:26px;margin:48px 0 12px}
+article h3{font-weight:500;font-size:19px;margin:28px 0 8px}
+article p,article li{font-size:17px;line-height:1.7;color:var(--ink)}
+article ul,article ol{padding-left:22px}article li{margin:6px 0}
+article a{color:var(--accent-ink);text-underline-offset:3px}
+article b{font-weight:600}
+blockquote,.tpl{margin:16px 0;padding:16px 20px;border-radius:12px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font-size:16px;line-height:1.7;color:var(--ink)}
+blockquote{font-family:var(--sans)}
+.cta{margin:56px 0 0;padding:24px 28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+.cta p{margin:0;color:var(--sec);font-size:16px;max-width:30rem}.cta b{display:block;color:var(--ink);font-weight:500;font-size:18px;margin-bottom:4px}
+.more{margin:48px 0 0}.more h2{font-size:22px;margin:0 0 12px}
+.list{list-style:none;padding:0;margin:0;max-width:760px}
+.list li{box-shadow:0 1px 0 var(--line);padding:20px 0}
+.list a{text-decoration:none;font-weight:500;font-size:19px;color:var(--ink)}.list a:hover{color:var(--accent-ink)}
+.list p{margin:6px 0 0;color:var(--sec);font-size:15px}
+.navr{display:flex;gap:24px;align-items:center}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Запис у Direct: чому губляться клієнти і як це виправити", "description": "Чому запис через Direct в Instagram втрачає клієнтів: відповіді із запізненням, загублені повідомлення, домовленості без підтвердження. І що з цим зробити.", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "uk", "image": "https://web3ukrokit.github.io/nagadayka/poster.jpg", "mainEntityOfPage": "https://web3ukrokit.github.io/nagadayka/blog/zapys-v-direct.html", "author": {"@type": "Organization", "name": "Нагадайка", "url": "https://web3ukrokit.github.io/nagadayka/"}, "publisher": {"@type": "Organization", "name": "Нагадайка", "url": "https://web3ukrokit.github.io/nagadayka/"}}</script>
+</head>
+<body>
+<div class="w">
+<nav>
+  <a class="logo" href=".././"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Нагадайка</a>
+  <div class="navr"><a class="navlink" href="../blog/">Статті</a><a class="navlink" href="https://t.me/nahadaika_bot">Відкрити бота</a></div>
+</nav>
+<p class="crumbs"><a href="../">Головна</a> / <a href="./">Статті</a></p>
+<article>
+<h1>Запис у Direct: чому губляться клієнти і як це виправити</h1>
+<p class="meta">Оновлено 18 грудня 2026</p>
+<p>«Запис у Direct» — найпоширеніший рядок у шапках майстрів. Він звичний, безкоштовний і не потребує налаштувань. Але саме на ньому часто губляться клієнти, і майстер навіть не знає про це. Розберемо, де саме відбуваються втрати і що з ними зробити.</p>
+
+<h2>Де губляться клієнти в Direct</h2>
+
+<h3>Людина пише, коли ви зайняті</h3>
+<p>Більшість клієнтів пишуть ввечері або у вихідні, коли мають вільну хвилину. Ви в цей час або з клієнткою, або відпочиваєте. Відповідь приходить через кілька годин, а за цей час людина могла написати ще двом майстрам і записатись до того, хто відповів першим.</p>
+
+<h3>Довге листування замість запису</h3>
+<p>Типовий діалог: «Добрий день, є вікно на четвер?» — «На четвер тільки 15:00» — «А на п'ятницю?» — «П'ятниця 11:00 або 17:00» — «А 17:00 скільки триває?» Чотири-п'ять повідомлень із перервами на години. На кожному кроці частина людей просто зникає, бо відклала розмову і забула.</p>
+
+<h3>Повідомлення губляться</h3>
+<p>Direct — це ще й реакції на сторіз, питання про ціни, повідомлення від постачальників і знайомих. Запит на запис легко прокрутити або відкрити й забути відповісти. Особливо якщо він потрапив у запити від людей, на яких ви не підписані.</p>
+
+<h3>Домовились, але не зафіксували</h3>
+<p>Запис, який живе лише в листуванні, легко переплутати: два записи на один час, неправильно запам'ятований день, забута клієнтка. Плюс клієнтка не завжди певна, чи її остаточно записали.</p>
+
+<h2>Як зменшити втрати, якщо залишаєтесь у Direct</h2>
+<ul>
+<li><b>Закріпіть у актуальних прайс і графік.</b> Менше питань «скільки коштує» і «чи працюєте в суботу».</li>
+<li><b>Підготуйте швидкі відповіді.</b> В Instagram можна зберегти шаблони відповідей і вставляти їх у два дотики.</li>
+<li><b>Пропонуйте конкретний час.</b> Замість «коли вам зручно» одразу пишіть два-три вільні вікна.</li>
+<li><b>Фіксуйте запис в одному місці.</b> Таблиця, календар чи блокнот — головне, щоб він був один.</li>
+<li><b>Надсилайте підтвердження.</b> Коротке «Записала вас на четвер о 15:00» знімає сумніви. Шаблони є в статті <a href="nahaduvannia-shablony.html">«Шаблони нагадувань клієнтам»</a>.</li>
+</ul>
+<p>Ці кроки допомагають, але не прибирають головну проблему: людина все одно чекає на вашу відповідь.</p>
+
+<h2>Як прибрати очікування повністю</h2>
+<p>Найнадійніший спосіб — дати клієнтці можливість записатись самій, коли їй зручно, без вашої участі. Для цього потрібен онлайн-запис: посилання, де видно ваші послуги, ціни й вільний час. Людина обирає вікно о 23:40, а ви бачите готовий запис уранці.</p>
+<p>Direct при цьому нікуди не зникає. Ви й далі спілкуєтесь із клієнтами, відповідаєте на питання й обговорюєте дизайн. Просто сам запис більше не залежить від того, наскільки швидко ви відповіли.</p>
+
+<h2>Що змінити в шапці профілю</h2>
+<p>Якщо з'являється онлайн-запис, рядок «Запис у Direct» варто замінити на заклик із посиланням: «Запис онлайн 24/7 ↓». Як оформити решту шапки, щоб вона вела до запису, — у статті <a href="shapka-instagram.html">«Як оформити шапку Instagram майстру»</a>.</p>
+
+
+<h2>Як зрозуміти, скільки клієнтів ви втрачаєте</h2>
+<p>Точно порахувати втрати складно, але можна оцінити. Протягом тижня позначайте в нотатках кожен запит на запис у Direct і чим він закінчився: записали, людина не відповіла, не домовились про час. Часто з'ясовується, що частина розмов обривається після першої-другої відповіді. Кожна така розмова — потенційна клієнтка, яка записалась до когось іншого.</p>
+
+<h2>Скільки часу забирає запис у листуванні</h2>
+<p>Ще один прихований кошт Direct — ваш власний час. Кожна розмова про вільне вікно — це кілька повідомлень, перерви між клієнтками й відповіді ввечері замість відпочинку. Якщо за день приходить п'ять-десять таких запитів, на них легко йде година. За місяць це десятки годин, які можна було провести з клієнтками або просто відпочити.</p>
+
+<h2>Типові заперечення і що з ними робити</h2>
+<p><b>«Моїм клієнтам зручніше писати».</b> Постійним клієнткам — можливо. Але нові часто приходять ввечері з реклами чи рекомендації й хочуть записатись одразу, без розмови. Онлайн-запис не забирає Direct, а додає ще один спосіб.</p>
+<p><b>«Я хочу сама обирати, кого й коли записувати».</b> У більшості сервісів ви самі задаєте робочі години, тривалість процедур і перерви. Клієнт бачить лише ті вікна, які ви відкрили.</p>
+<p><b>«Це складно налаштувати».</b> Простий онлайн-запис налаштовується за вечір: послуги, ціни, тривалість і графік. Це значно менше часу, ніж тиждень листування про вільні вікна.</p>
+<h2>Коротко</h2>
+<ul>
+<li>У Direct губляться ті, хто написав, коли ви зайняті, і ті, хто втомився від довгого листування.</li>
+<li>Швидкі відповіді, прайс в актуальних і конкретні варіанти часу зменшують втрати.</li>
+<li>Онлайн-запис прибирає очікування: клієнт записується сам, у будь-який час.</li>
+</ul>
+<div class="cta"><p><b>Запис і нагадування без листування</b>Нагадайка — онлайн-запис у Telegram для майстрів. Клієнт сам обирає час, бот нагадує про візит. 14 днів безкоштовно</p><a class="btn primary" href="https://t.me/nahadaika_bot">Спробувати</a></div>
+<div class="more"><h2>Читайте також</h2><ul class="list"><li><a href="shapka-instagram.html">Як оформити шапку Instagram майстру, щоб клієнти записувались</a><p>Практичні поради, як оформити шапку профілю Instagram майстру краси: ім&#x27;я профілю, опис, адреса, посилання на запис і актуальні сторіз.</p></li><li><a href="nevyavky.html">Як зменшити неявки клієнтів: 5 способів для майстра</a><p>П&#x27;ять практичних способів зменшити кількість клієнтів, які не приходять на запис: нагадування, підтвердження, простий перенос, передоплата і правила запису.</p></li></ul></div>
+<p class="meta" style="margin-top:32px"><a href="../" style="color:var(--sec)">Як працює Нагадайка →</a></p>
+</article>
+</div>
+<footer><div class="w">Нагадайка, онлайн-запис і нагадування в Telegram · <a href="../blog/">Статті</a> · <a href="https://t.me/nahadaika_bot">t.me/nahadaika_bot</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Шаблони нагадувань клієнтам про запис (можна копіювати) — Нагадайка</title>
+<meta name="description" content="Готові тексти нагадувань для майстрів краси: підтвердження запису, нагадування за день і за дві години, перенос, неявка і повернення клієнта. Можна копіювати й адаптувати.">
+<link rel="canonical" href="https://web3ukrokit.github.io/nagadayka/blog/nahaduvannia-shablony.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Шаблони нагадувань клієнтам про запис (можна копіювати) — Нагадайка">
+<meta property="og:description" content="Готові тексти нагадувань для майстрів краси: підтвердження запису, нагадування за день і за дві години, перенос, неявка і повернення клієнта. Можна копіювати й адаптувати.">
+<meta property="og:url" content="https://web3ukrokit.github.io/nagadayka/blog/nahaduvannia-shablony.html">
+<meta property="og:image" content="https://web3ukrokit.github.io/nagadayka/poster.jpg">
+<meta property="og:locale" content="uk_UA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f4ee;--card:#fdfbf7;--raised:#efe9df;--ink:#1f1b16;--sec:#5e554a;--mute:#7b7266;
+  --line:rgba(31,27,22,.09);--accent:#b5503c;--accent-ink:#b5503c;--on-accent:#fff;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --sans:Onest,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+.t{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:.92em}
+
+nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:17px;text-decoration:none}
+.logo svg{width:20px;height:20px;stroke:var(--accent-ink);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.navlink{font-size:15px;font-weight:500;text-decoration:none;color:var(--sec);transition:color .15s var(--ease)}
+.navlink:hover{color:var(--ink)}
+
+.btn{display:inline-flex;align-items:center;height:48px;padding:0 20px;border-radius:10px;font:500 16px/1 var(--sans);text-decoration:none;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,.navlink:focus-visible,summary:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px}
+.primary{background:var(--accent);color:var(--on-accent)}
+.primary:hover{background:#a24734}
+.secondary{background:var(--raised);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.secondary:hover{background:var(--card)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center;min-height:min(calc(100svh - 64px),840px);padding:32px 0 64px}
+h1{font-variant-numeric:tabular-nums;font-weight:500;font-size:clamp(40px,5.6vw,64px);line-height:1.04;letter-spacing:-.03em;margin:0 0 24px;max-width:14ch}
+.lead{font-size:19px;line-height:1.55;color:var(--sec);max-width:36rem;margin:0 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.note{margin:16px 0 0;font-size:14px;color:var(--mute)}
+.phone{justify-self:end;width:min(360px,100%);aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:var(--raised);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.phone video{display:block;width:100%;height:100%;object-fit:cover}
+
+section{padding:96px 0}
+h2{font-weight:500;font-size:clamp(30px,3.6vw,40px);line-height:1.12;letter-spacing:-.02em;margin:0 0 16px}
+.sub{color:var(--sec);max-width:36rem;margin:0 0 48px;font-size:17px}
+
+.offer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px;padding:24px 28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.offer p{margin:0;font-size:17px;color:var(--sec);max-width:40rem}
+.offer b{display:block;font-weight:500;color:var(--ink);font-size:20px;margin-bottom:4px}
+.offer a{font-weight:500;color:var(--accent-ink);text-decoration:none;white-space:nowrap}
+.offer a:hover{text-decoration:underline;text-underline-offset:4px}
+
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px}
+.why h3{font-weight:500;font-size:19px;margin:0 0 8px}
+.why p{margin:0;color:var(--sec)}
+
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:32px}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:16px}
+.steps .t{color:var(--accent-ink);padding-top:2px}
+.steps h3{font-weight:500;font-size:19px;margin:0 0 4px}
+.steps p{margin:0;color:var(--sec)}
+
+.day{border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line),0 8px 24px rgba(0,0,0,.06);padding:8px}
+.day header{display:flex;justify-content:space-between;align-items:baseline;padding:16px 16px 12px}
+.day header b{font-weight:500;font-size:17px}
+.day header span{font-size:13px;color:var(--mute)}
+.row{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;min-height:56px;padding:8px 16px;border-radius:8px}
+.row+.row{box-shadow:0 -1px 0 var(--line)}
+.row .t{color:var(--sec)}
+.row b{display:block;font-weight:500;font-size:15px}
+.row small{display:block;font-size:13px;color:var(--mute)}
+.st{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:6px;white-space:nowrap}
+.st i{width:6px;height:6px;border-radius:50%;background:var(--mute)}
+.st.ok{color:var(--ink)}.st.ok i{background:#4a9a6a}
+.row.new{background:var(--raised)}
+.st.nw i{background:var(--accent-ink)}
+
+.price{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px}
+.plan{padding:28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.plan.main{box-shadow:inset 0 0 0 1px var(--accent-ink)}
+.plan h3{font-weight:500;font-size:16px;color:var(--sec);margin:0 0 16px}
+.fig{font-weight:500;font-size:40px;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:0 0 16px}
+.fig small{font-size:16px;color:var(--mute);letter-spacing:0;font-weight:400}
+.plan p{margin:0;color:var(--sec);font-size:15px}
+
+.faq{max-width:760px}
+details{box-shadow:0 1px 0 var(--line);padding:20px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px;font-weight:500;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary svg{flex:none;width:18px;height:18px;stroke:var(--mute);fill:none;stroke-width:1.5;margin-top:4px;transition:transform .18s var(--ease)}
+details[open] summary svg{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--sec);max-width:40rem}
+
+.final{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.final p{margin:0;color:var(--sec);max-width:32rem}
+footer{padding:32px 0;font-size:14px;color:var(--mute);box-shadow:0 -1px 0 var(--line)}
+footer a{text-decoration:none;color:var(--sec)}
+
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;gap:48px;min-height:0;padding:48px 0 64px}
+  h1{font-size:40px;max-width:none}
+  .lead{font-size:18px}
+  .phone{justify-self:center;width:min(320px,100%)}
+  section{padding:72px 0}
+  .why,.how{grid-template-columns:1fr;gap:32px 0}
+  .price{grid-template-columns:1fr}
+  .day header span{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.crumbs{font-size:14px;color:var(--mute);margin:32px 0 16px}.crumbs a{color:var(--sec);text-decoration:none}
+article{max-width:720px;padding:0 0 64px}
+article h1{font-size:clamp(32px,4.4vw,48px);max-width:none;margin-bottom:16px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 40px}
+article h2{font-size:26px;margin:48px 0 12px}
+article h3{font-weight:500;font-size:19px;margin:28px 0 8px}
+article p,article li{font-size:17px;line-height:1.7;color:var(--ink)}
+article ul,article ol{padding-left:22px}article li{margin:6px 0}
+article a{color:var(--accent-ink);text-underline-offset:3px}
+article b{font-weight:600}
+blockquote,.tpl{margin:16px 0;padding:16px 20px;border-radius:12px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font-size:16px;line-height:1.7;color:var(--ink)}
+blockquote{font-family:var(--sans)}
+.cta{margin:56px 0 0;padding:24px 28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+.cta p{margin:0;color:var(--sec);font-size:16px;max-width:30rem}.cta b{display:block;color:var(--ink);font-weight:500;font-size:18px;margin-bottom:4px}
+.more{margin:48px 0 0}.more h2{font-size:22px;margin:0 0 12px}
+.list{list-style:none;padding:0;margin:0;max-width:760px}
+.list li{box-shadow:0 1px 0 var(--line);padding:20px 0}
+.list a{text-decoration:none;font-weight:500;font-size:19px;color:var(--ink)}.list a:hover{color:var(--accent-ink)}
+.list p{margin:6px 0 0;color:var(--sec);font-size:15px}
+.navr{display:flex;gap:24px;align-items:center}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Шаблони нагадувань клієнтам про запис (можна копіювати)", "description": "Готові тексти нагадувань для майстрів краси: підтвердження запису, нагадування за день і за дві години, перенос, неявка і повернення клієнта. Можна копіювати й адаптувати.", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "uk", "image": "https://web3ukrokit.github.io/nagadayka/poster.jpg", "mainEntityOfPage": "https://web3ukrokit.github.io/nagadayka/blog/nahaduvannia-shablony.html", "author": {"@type": "Organization", "name": "Нагадайка", "url": "https://web3ukrokit.github.io/nagadayka/"}, "publisher": {"@type": "Organization", "name": "Нагадайка", "url": "https://web3ukrokit.github.io/nagadayka/"}}</script>
+</head>
+<body>
+<div class="w">
+<nav>
+  <a class="logo" href=".././"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Нагадайка</a>
+  <div class="navr"><a class="navlink" href="../blog/">Статті</a><a class="navlink" href="https://t.me/nahadaika_bot">Відкрити бота</a></div>
+</nav>
+<p class="crumbs"><a href="../">Головна</a> / <a href="./">Статті</a></p>
+<article>
+<h1>Шаблони нагадувань клієнтам про запис (можна копіювати)</h1>
+<p class="meta">Оновлено 18 грудня 2026</p>
+<p>Нагадування — найпростіший спосіб зменшити неявки. Але писати щоразу новий текст довго, а набраний поспіхом виходить або сухим, або занадто довгим. Нижче — шаблони для типових ситуацій. Копіюйте, підставляйте свої дані й адаптуйте під свій стиль спілкування. Шаблони написані від імені майстрині, за потреби змініть рід./p>
+
+<h2>Як писати нагадування</h2>
+<ul>
+<li><b>Коротко.</b> Послуга, дата, час, адреса. Решту клієнтка знає.</li>
+<li><b>Ввічливо, але без надмірності.</b> Одне привітання, без трьох рядків смайлів.</li>
+<li><b>З дією.</b> Попросіть підтвердити або дайте простий спосіб перенести.</li>
+<li><b>Вчасно.</b> За день — щоб можна було перенести, за дві години — щоб не забули.</li>
+</ul>
+<p>Чому працюють саме два нагадування, детальніше в статті <a href="nevyavky.html">«Як зменшити неявки клієнтів»</a>.</p>
+
+<h2>1. Підтвердження одразу після запису</h2>
+<div class="tpl">Дякую за запис 🙂<br>Чекаю вас [дата] о [час] на [послуга].<br>Адреса: [адреса].<br>Якщо плани зміняться, напишіть, будь ласка, заздалегідь — перенесемо.</div>
+<p>Це повідомлення знімає сумнів «а чи мене записали». Особливо важливо, якщо домовлялись у листуванні.</p>
+
+<h2>2. Нагадування за день</h2>
+<div class="tpl">Добрий день, [ім'я]. Нагадую про запис завтра, [дата], о [час] — [послуга].<br>Підтвердіть, будь ласка, що будете. Якщо потрібно перенести — напишіть, підберемо інший час.</div>
+<p>Головне тут — прохання підтвердити. Ті, хто не відповів до вечора, потребують уваги.</p>
+
+<h2>3. Нагадування за дві години</h2>
+<div class="tpl">[Ім'я], чекаю вас сьогодні о [час] 🙂<br>Адреса: [адреса]. [Як знайти: вхід з двору, 2 поверх.]</div>
+<p>Коротке повідомлення в день візиту. Зручно додати підказку, як знайти вхід, особливо для нових клієнтів.</p>
+
+<h2>4. Якщо клієнт не підтвердив</h2>
+<div class="tpl">[Ім'я], уточнюю щодо завтрашнього запису о [час]. Ви будете? Якщо ні — нічого страшного, я зможу віддати час іншій клієнтці.</div>
+<p>Фраза про те, що час можна віддати іншій, допомагає людині чесно сказати «не зможу», а не мовчати.</p>
+
+<h2>5. Перенос запису</h2>
+<div class="tpl">Без проблем, перенесемо. Є вільний час: [день] о [час], [день] о [час]. Який вам зручніше?</div>
+<p>Пропонуйте конкретні варіанти, а не «коли вам зручно». Так домовитись виходить за одне-два повідомлення.</p>
+
+<h2>6. Після неявки</h2>
+<div class="tpl">[Ім'я], сьогодні не побачились. Сподіваюсь, все добре. Якщо захочете записатись знову — напишіть, підберемо час.</div>
+<p>Без докорів. Мета — зберегти клієнтку, а не довести, що вона неправа. Якщо неявки повторюються, доречно м'яко нагадати про правила запису або попросити передоплату.</p>
+
+<h2>7. Повернення клієнта, який давно не приходив</h2>
+<div class="tpl">[Ім'я], добрий день. Давно вас не бачила 🙂 Якщо час оновити [послуга] — маю вільні вікна на цьому тижні: [дні].</div>
+<p>Таке повідомлення доречне через 4–6 тижнів після останнього візиту для манікюру чи брів. Не надсилайте його частіше, ніж раз на кілька місяців.</p>
+
+<h2>8. Прохання про відгук</h2>
+<div class="tpl">Дякую, що прийшли 🙂 Якщо вам сподобалось, буду вдячна за коротенький відгук: [посилання на Google Maps або Instagram].</div>
+<p>Найкраще надсилати через кілька годин після візиту, коли результат ще свіжий.</p>
+
+<h2>Коли шаблонів стає забагато</h2>
+<p>При кількох клієнтах на день надсилати це все вручну — окрема робота. Нагадування за день і за дві години, підтвердження й прохання про відгук можна автоматизувати, щоб вони надходили самі. Тоді вручну залишаються тільки особисті повідомлення, де справді потрібен ваш голос.</p>
+
+<h2>Де зберігати шаблони</h2>
+<p>Щоб шаблони справді економили час, вони мають бути під рукою. Кілька зручних варіантів:</p>
+<ul>
+<li><b>Швидкі відповіді в Instagram.</b> Зберігаєте текст із коротким ключем і вставляєте його в Direct кількома дотиками.</li>
+<li><b>Нотатки в телефоні.</b> Окрема нотатка з усіма шаблонами, звідки їх зручно копіювати.</li>
+<li><b>Збережені повідомлення в Telegram.</b> Підходять, якщо ви спілкуєтесь із клієнтами там.</li>
+</ul>
+
+<h2>Як підлаштувати текст під себе</h2>
+<p>Шаблон — це основа, а не готовий текст на всі випадки. Якщо ви спілкуєтесь із клієнтами на «ти», змініть звертання. Якщо ваш стиль теплий і неформальний, додайте одне-два слова, які ви зазвичай вживаєте. Головне — не втратити суть: дата, час, послуга і проста дія для клієнтки.</p>
+<p>Перечитайте шаблон уголос. Якщо звучить так, як ви говорите з клієнтками під час процедури, — він готовий.</p>
+
+<h2>Нагадування для довгих процедур</h2>
+<p>Якщо процедура триває кілька годин, наприклад нарощення чи складний дизайн, у нагадування за день варто додати практичну деталь: скільки часу закласти, чи прийти без покриття, чи треба щось взяти з собою. Це зменшує запізнення й неприємні сюрпризи на місці, а клієнтка відчуває, що про неї подбали заздалегідь.</p>
+
+<h2>Коли нагадування дратують</h2>
+<p>Нагадування корисні, поки їх небагато. Два повідомлення перед візитом сприймаються як турбота, а п'ять — як спам. Не надсилайте нагадування пізно ввечері чи рано вранці, якщо візит не о такій порі, і не дублюйте одне й те саме в різних месенджерах.</p>
+<div class="cta"><p><b>Запис і нагадування без листування</b>Нагадайка — онлайн-запис у Telegram для майстрів. Клієнт сам обирає час, бот нагадує про візит. 14 днів безкоштовно</p><a class="btn primary" href="https://t.me/nahadaika_bot">Спробувати</a></div>
+<div class="more"><h2>Читайте також</h2><ul class="list"><li><a href="nevyavky.html">Як зменшити неявки клієнтів: 5 способів для майстра</a><p>П&#x27;ять практичних способів зменшити кількість клієнтів, які не приходять на запис: нагадування, підтвердження, простий перенос, передоплата і правила запису.</p></li><li><a href="zapys-v-direct.html">Запис у Direct: чому губляться клієнти і як це виправити</a><p>Чому запис через Direct в Instagram втрачає клієнтів: відповіді із запізненням, загублені повідомлення, домовленості без підтвердження. І що з цим зробити.</p></li></ul></div>
+<p class="meta" style="margin-top:32px"><a href="../" style="color:var(--sec)">Як працює Нагадайка →</a></p>
+</article>
+</div>
+<footer><div class="w">Нагадайка, онлайн-запис і нагадування в Telegram · <a href="../blog/">Статті</a> · <a href="https://t.me/nahadaika_bot">t.me/nahadaika_bot</a></div></footer>
+</body>
+</html>

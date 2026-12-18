@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Altegio, Booksy чи бот у Telegram: що обрати майстру-одиночці — Нагадайка</title>
+<meta name="description" content="Порівняння трьох підходів до онлайн-запису для майстра, який працює сам: повноцінні CRM на кшталт Altegio, маркетплейси на кшталт Booksy і запис через бота в Telegram.">
+<link rel="canonical" href="https://web3ukrokit.github.io/nagadayka/blog/altegio-booksy-telegram.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Altegio, Booksy чи бот у Telegram: що обрати майстру-одиночці — Нагадайка">
+<meta property="og:description" content="Порівняння трьох підходів до онлайн-запису для майстра, який працює сам: повноцінні CRM на кшталт Altegio, маркетплейси на кшталт Booksy і запис через бота в Telegram.">
+<meta property="og:url" content="https://web3ukrokit.github.io/nagadayka/blog/altegio-booksy-telegram.html">
+<meta property="og:image" content="https://web3ukrokit.github.io/nagadayka/poster.jpg">
+<meta property="og:locale" content="uk_UA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f4ee;--card:#fdfbf7;--raised:#efe9df;--ink:#1f1b16;--sec:#5e554a;--mute:#7b7266;
+  --line:rgba(31,27,22,.09);--accent:#b5503c;--accent-ink:#b5503c;--on-accent:#fff;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --sans:Onest,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+.t{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:.92em}
+
+nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:17px;text-decoration:none}
+.logo svg{width:20px;height:20px;stroke:var(--accent-ink);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.navlink{font-size:15px;font-weight:500;text-decoration:none;color:var(--sec);transition:color .15s var(--ease)}
+.navlink:hover{color:var(--ink)}
+
+.btn{display:inline-flex;align-items:center;height:48px;padding:0 20px;border-radius:10px;font:500 16px/1 var(--sans);text-decoration:none;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,.navlink:focus-visible,summary:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px}
+.primary{background:var(--accent);color:var(--on-accent)}
+.primary:hover{background:#a24734}
+.secondary{background:var(--raised);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.secondary:hover{background:var(--card)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center;min-height:min(calc(100svh - 64px),840px);padding:32px 0 64px}
+h1{font-variant-numeric:tabular-nums;font-weight:500;font-size:clamp(40px,5.6vw,64px);line-height:1.04;letter-spacing:-.03em;margin:0 0 24px;max-width:14ch}
+.lead{font-size:19px;line-height:1.55;color:var(--sec);max-width:36rem;margin:0 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.note{margin:16px 0 0;font-size:14px;color:var(--mute)}
+.phone{justify-self:end;width:min(360px,100%);aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:var(--raised);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.phone video{display:block;width:100%;height:100%;object-fit:cover}
+
+section{padding:96px 0}
+h2{font-weight:500;font-size:clamp(30px,3.6vw,40px);line-height:1.12;letter-spacing:-.02em;margin:0 0 16px}
+.sub{color:var(--sec);max-width:36rem;margin:0 0 48px;font-size:17px}
+
+.offer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px;padding:24px 28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.offer p{margin:0;font-size:17px;color:var(--sec);max-width:40rem}
+.offer b{display:block;font-weight:500;color:var(--ink);font-size:20px;margin-bottom:4px}
+.offer a{font-weight:500;color:var(--accent-ink);text-decoration:none;white-space:nowrap}
+.offer a:hover{text-decoration:underline;text-underline-offset:4px}
+
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px}
+.why h3{font-weight:500;font-size:19px;margin:0 0 8px}
+.why p{margin:0;color:var(--sec)}
+
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:32px}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:16px}
+.steps .t{color:var(--accent-ink);padding-top:2px}
+.steps h3{font-weight:500;font-size:19px;margin:0 0 4px}
+.steps p{margin:0;color:var(--sec)}
+
+.day{border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line),0 8px 24px rgba(0,0,0,.06);padding:8px}
+.day header{display:flex;justify-content:space-between;align-items:baseline;padding:16px 16px 12px}
+.day header b{font-weight:500;font-size:17px}
+.day header span{font-size:13px;color:var(--mute)}
+.row{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;min-height:56px;padding:8px 16px;border-radius:8px}
+.row+.row{box-shadow:0 -1px 0 var(--line)}
+.row .t{color:var(--sec)}
+.row b{display:block;font-weight:500;font-size:15px}
+.row small{display:block;font-size:13px;color:var(--mute)}
+.st{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:6px;white-space:nowrap}
+.st i{width:6px;height:6px;border-radius:50%;background:var(--mute)}
+.st.ok{color:var(--ink)}.st.ok i{background:#4a9a6a}
+.row.new{background:var(--raised)}
+.st.nw i{background:var(--accent-ink)}
+
+.price{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px}
+.plan{padding:28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.plan.main{box-shadow:inset 0 0 0 1px var(--accent-ink)}
+.plan h3{font-weight:500;font-size:16px;color:var(--sec);margin:0 0 16px}
+.fig{font-weight:500;font-size:40px;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:0 0 16px}
+.fig small{font-size:16px;color:var(--mute);letter-spacing:0;font-weight:400}
+.plan p{margin:0;color:var(--sec);font-size:15px}
+
+.faq{max-width:760px}
+details{box-shadow:0 1px 0 var(--line);padding:20px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px;font-weight:500;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary svg{flex:none;width:18px;height:18px;stroke:var(--mute);fill:none;stroke-width:1.5;margin-top:4px;transition:transform .18s var(--ease)}
+details[open] summary svg{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--sec);max-width:40rem}
+
+.final{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.final p{margin:0;color:var(--sec);max-width:32rem}
+footer{padding:32px 0;font-size:14px;color:var(--mute);box-shadow:0 -1px 0 var(--line)}
+footer a{text-decoration:none;color:var(--sec)}
+
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;gap:48px;min-height:0;padding:48px 0 64px}
+  h1{font-size:40px;max-width:none}
+  .lead{font-size:18px}
+  .phone{justify-self:center;width:min(320px,100%)}
+  section{padding:72px 0}
+  .why,.how{grid-template-columns:1fr;gap:32px 0}
+  .price{grid-template-columns:1fr}
+  .day header span{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.crumbs{font-size:14px;color:var(--mute);margin:32px 0 16px}.crumbs a{color:var(--sec);text-decoration:none}
+article{max-width:720px;padding:0 0 64px}
+article h1{font-size:clamp(32px,4.4vw,48px);max-width:none;margin-bottom:16px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 40px}
+article h2{font-size:26px;margin:48px 0 12px}
+article h3{font-weight:500;font-size:19px;margin:28px 0 8px}
+article p,article li{font-size:17px;line-height:1.7;color:var(--ink)}
+article ul,article ol{padding-left:22px}article li{margin:6px 0}
+article a{color:var(--accent-ink);text-underline-offset:3px}
+article b{font-weight:600}
+blockquote,.tpl{margin:16px 0;padding:16px 20px;border-radius:12px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font-size:16px;line-height:1.7;color:var(--ink)}
+blockquote{font-family:var(--sans)}
+.cta{margin:56px 0 0;padding:24px 28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+.cta p{margin:0;color:var(--sec);font-size:16px;max-width:30rem}.cta b{display:block;color:var(--ink);font-weight:500;font-size:18px;margin-bottom:4px}
+.more{margin:48px 0 0}.more h2{font-size:22px;margin:0 0 12px}
+.list{list-style:none;padding:0;margin:0;max-width:760px}
+.list li{box-shadow:0 1px 0 var(--line);padding:20px 0}
+.list a{text-decoration:none;font-weight:500;font-size:19px;color:var(--ink)}.list a:hover{color:var(--accent-ink)}
+.list p{margin:6px 0 0;color:var(--sec);font-size:15px}
+.navr{display:flex;gap:24px;align-items:center}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Altegio, Booksy чи бот у Telegram: що обрати майстру-одиночці", "description": "Порівняння трьох підходів до онлайн-запису для майстра, який працює сам: повноцінні CRM на кшталт Altegio, маркетплейси на кшталт Booksy і запис через бота в Telegram.", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "uk", "image": "https://web3ukrokit.github.io/nagadayka/poster.jpg", "mainEntityOfPage": "https://web3ukrokit.github.io/nagadayka/blog/altegio-booksy-telegram.html", "author": {"@type": "Organization", "name": "Нагадайка", "url": "https://web3ukrokit.github.io/nagadayka/"}, "publisher": {"@type": "Organization", "name": "Нагадайка", "url": "https://web3ukrokit.github.io/nagadayka/"}}</script>
+</head>
+<body>
+<div class="w">
+<nav>
+  <a class="logo" href=".././"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Нагадайка</a>
+  <div class="navr"><a class="navlink" href="../blog/">Статті</a><a class="navlink" href="https://t.me/nahadaika_bot">Відкрити бота</a></div>
+</nav>
+<p class="crumbs"><a href="../">Головна</a> / <a href="./">Статті</a></p>
+<article>
+<h1>Altegio, Booksy чи бот у Telegram: що обрати майстру-одиночці</h1>
+<p class="meta">Оновлено 18 грудня 2026</p>
+<p>Коли запис у Direct перестає справлятись, майстер починає шукати онлайн-запис. Варіантів багато, і вони дуже різні за складністю. Ця стаття не про те, що один сервіс кращий за інший, а про те, якому майстру який підхід підходить. Ціни в усіх сервісів змінюються, тому перевірте актуальні ціни на їхніх сайтах перед вибором.</p>
+
+<h2>Три підходи до онлайн-запису</h2>
+<p>Умовно всі рішення можна поділити на три групи:</p>
+<ul>
+<li><b>CRM для салонів</b>, наприклад Altegio. Це повноцінна система обліку: запис, клієнтська база, склад матеріалів, зарплати майстрів, фінансові звіти.</li>
+<li><b>Маркетплейси краси</b>, наприклад Booksy. Окрім запису, вони дають каталог, у якому вас можуть знайти нові клієнти.</li>
+<li><b>Бот у Telegram.</b> Запис відбувається прямо в месенджері, який у клієнтів уже встановлений, без окремого застосунку чи сайту.</li>
+</ul>
+
+<h2>CRM для салонів: коли вона виправдана</h2>
+<p>Системи на кшталт Altegio створені для бізнесу з кількома майстрами, адміністратором і обліком. Їхня сильна сторона — глибина: можна вести склад, рахувати відсотки майстрам, бачити фінансову аналітику, налаштувати віджет на сайті.</p>
+<p>Для майстра-одиночки ця глибина часто зайва. Багато функцій ви не використаєте, а на налаштування й навчання піде час. Якщо ж у вас студія з кількома майстрами й адміністратором — CRM, найімовірніше, правильний вибір.</p>
+<p><b>Кому підходить:</b> салонам і студіям із командою, де потрібен облік і звітність.</p>
+
+<h2>Маркетплейси: коли потрібні нові клієнти</h2>
+<p>Головна відмінність маркетплейсу на кшталт Booksy — каталог. Клієнти шукають майстра поруч, бачать відгуки й записуються. Для майстра, який тільки починає або переїхав у нове місто, це може бути джерелом клієнтів.</p>
+<p>Варто враховувати, що клієнту зазвичай потрібно встановити застосунок або зареєструватись, а частина ваших постійних клієнтів робити це не захоче. І ви знаходитесь в одному каталозі з конкурентами поруч.</p>
+<p><b>Кому підходить:</b> майстрам, яким насамперед потрібен потік нових клієнтів, у містах, де цим каталогом активно користуються.</p>
+
+<h2>Бот у Telegram: коли потрібен простий запис без зайвого</h2>
+<p>Бот у Telegram вирішує одну задачу: клієнт сам записується на вільний час, а бот нагадує йому про візит. Клієнту нічого не треба встановлювати — Telegram у більшості людей уже є. Посилання на бота ставиться в шапку Instagram замість «запис у Direct».</p>
+<p>Обмеження теж треба розуміти: бот не дає нових клієнтів з каталогу і не замінить повноцінну CRM зі складом і зарплатами. Це інструмент для майстра, у якого вже є клієнти й Instagram, і який хоче перестати вести запис у листуванні.</p>
+<p><b>Кому підходить:</b> майстрам-одиночкам і невеликим студіям, які приймають запис через Direct, телефон чи Viber.</p>
+
+<h2>Питання, які варто поставити собі перед вибором</h2>
+<ol>
+<li><b>Скільки людей працює?</b> Якщо ви одна — складна CRM, швидше за все, зайва.</li>
+<li><b>Звідки приходять клієнти?</b> Якщо з Instagram і за рекомендаціями — каталог менш важливий, ніж зручність запису для тих, хто вже вас знайшов.</li>
+<li><b>Чи готові ваші клієнти щось встановлювати?</b> Постійні клієнтки рідко хочуть новий застосунок заради одного майстра.</li>
+<li><b>Скільки часу ви готові витратити на налаштування?</b> Деякі системи налаштовуються вечір, інші — кілька днів.</li>
+<li><b>Що для вас головне: облік, нові клієнти чи менше листування?</b> Відповідь на це питання зазвичай і визначає вибір.</li>
+</ol>
+
+<h2>Можна поєднувати</h2>
+<p>Ці підходи не виключають один одного. Деякі майстри мають профіль у маркетплейсі для нових клієнтів, а постійних записують через простіший інструмент. Головне — щоб у вас був один розклад, який ви бачите цілком, і щоб записи не дублювались.</p>
+<p>Якщо ви обираєте варіант із посиланням у шапці Instagram, подивіться також <a href="shapka-instagram.html">як оформити шапку профілю</a>, щоб клієнти справді по ньому переходили.</p>
+
+<h2>На що звернути увагу під час тестового періоду</h2>
+<p>Більшість сервісів дають безкоштовний пробний період. Щоб він не пройшов даремно, перевірте кілька речей на практиці, а не лише в описі:</p>
+<ul>
+<li><b>Запишіть себе як клієнт.</b> Скільки кроків від посилання до готового запису? Чи треба реєструватись або щось встановлювати?</li>
+<li><b>Попросіть двох-трьох постійних клієнток записатись.</b> Їхня реакція скаже більше за будь-який огляд.</li>
+<li><b>Перевірте нагадування.</b> Чи приходять вони вчасно і чи зрозумілий текст?</li>
+<li><b>Змініть графік і ціни.</b> Наскільки це швидко з телефона, між клієнтами?</li>
+<li><b>Подивіться, як скасовувати.</b> Чи легко клієнтці перенести запис і чи дізнаєтесь ви про це одразу?</li>
+</ul>
+
+<h2>Перехід без втрати клієнтів</h2>
+<p>Який би варіант ви не обрали, перехід краще робити поступово. Перший тиждень залиште обидва способи: і Direct, і нове посилання. Нових клієнтів одразу направляйте на онлайн-запис, а постійним розкажіть про нього під час візиту. Додайте посилання в шапку профілю й закріпіть сторіз із коротким поясненням, як записатись.</p>
+<p>Ще одна порада: не намагайтесь перенести в новий сервіс одразу всю історію клієнтів. Достатньо внести майбутні записи, решта накопичиться природно.</p>
+<p>Через два-три тижні більшість клієнтів звикне, і листування про вільні вікна стане значно менше.</p>
+<div class="cta"><p><b>Запис і нагадування без листування</b>Нагадайка — онлайн-запис у Telegram для майстрів. Клієнт сам обирає час, бот нагадує про візит. 14 днів безкоштовно</p><a class="btn primary" href="https://t.me/nahadaika_bot">Спробувати</a></div>
+<div class="more"><h2>Читайте також</h2><ul class="list"><li><a href="shapka-instagram.html">Як оформити шапку Instagram майстру, щоб клієнти записувались</a><p>Практичні поради, як оформити шапку профілю Instagram майстру краси: ім&#x27;я профілю, опис, адреса, посилання на запис і актуальні сторіз.</p></li><li><a href="zapys-v-direct.html">Запис у Direct: чому губляться клієнти і як це виправити</a><p>Чому запис через Direct в Instagram втрачає клієнтів: відповіді із запізненням, загублені повідомлення, домовленості без підтвердження. І що з цим зробити.</p></li></ul></div>
+<p class="meta" style="margin-top:32px"><a href="../" style="color:var(--sec)">Як працює Нагадайка →</a></p>
+</article>
+</div>
+<footer><div class="w">Нагадайка, онлайн-запис і нагадування в Telegram · <a href="../blog/">Статті</a> · <a href="https://t.me/nahadaika_bot">t.me/nahadaika_bot</a></div></footer>
+</body>
+</html>
