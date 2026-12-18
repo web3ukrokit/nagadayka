@@ -2,126 +2,201 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Нагадайка — онлайн-запис у Telegram</title>
-<meta name="description" content="Онлайн-запис у Telegram для майстрів краси: клієнти записуються самі 24/7, бот нагадує про візит. 14 днів безкоштовно.">
+<title>Нагадайка — онлайн-запис у Telegram для майстрів</title>
+<meta name="description" content="Онлайн-запис у Telegram для майстрів краси: клієнти записуються самі, бот нагадує про візит. 14 днів безкоштовно.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f6efe7,#1b1512);--card:light-dark(#fffaf4,#261e1a);--ink:light-dark(#2a1f1a,#f4ebe3);--mute:light-dark(#7a6a60,#b9a99e);--coral:#e8705a;--coral2:light-dark(#c9523d,#f08a75);--line:light-dark(#eadccf,#3a2e28);--dark:#14100e}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+:root{
+  --bg:#f7f4ee;--card:#fdfbf7;--raised:#efe9df;--ink:#1f1b16;--sec:#5e554a;--mute:#7b7266;
+  --line:rgba(31,27,22,.09);--accent:#b5503c;--accent-ink:#b5503c;--on-accent:#fff;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --sans:Onest,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.w{max-width:1140px;margin:0 auto;padding:0 20px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-.logo{font-weight:800;font-size:20px;display:flex;gap:10px;align-items:center;text-decoration:none}
-.logo i{width:32px;height:32px;border-radius:50%;background:var(--coral);display:grid;place-items:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:999px;background:var(--coral);color:#fff;font-weight:700;text-decoration:none;transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.btn.sm{min-height:40px;padding:8px 18px;font-size:15px}
-.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center;padding:24px 0 64px}
-h1{font-size:clamp(34px,5.4vw,56px);line-height:1.05;margin:0 0 18px;font-weight:800;letter-spacing:-.02em}
-.lead{font-size:18px;color:var(--mute);max-width:520px;margin:0 0 28px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.note{font-size:14px;color:var(--mute);margin-top:14px}
-.phone{justify-self:center;width:min(340px,100%);aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:var(--dark);box-shadow:0 30px 60px -20px rgba(60,30,20,.35)}
-.phone video{width:100%;height:100%;object-fit:cover;display:block}
-.band{background:var(--coral);color:#fff;padding:22px 0}
-.band .w{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
-.band b{font-size:clamp(20px,2.6vw,26px);line-height:1.2}
-.band .btn{background:#fff;color:var(--coral2)}
-section{padding:72px 0}
-h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin:0 0 32px;font-weight:800;letter-spacing:-.01em}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
-.card h3{margin:0 0 8px;font-size:19px}
-.card p{margin:0;color:var(--mute)}
-.ic{width:44px;height:44px;border-radius:12px;background:light-dark(#fde3dc,#3d2620);display:grid;place-items:center;margin-bottom:16px}
-.ic svg{width:24px;height:24px;stroke:var(--coral2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px;counter-reset:s}
-.step{position:relative;padding:24px 24px 24px 76px;background:var(--card);border-radius:20px;border:1px solid var(--line)}
-.step::before{counter-increment:s;content:counter(s);position:absolute;left:22px;top:22px;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800}
-.step h3{margin:6px 0 6px;font-size:18px}.step p{margin:0;color:var(--mute)}
-.dark{background:var(--dark);color:#f4ebe3}
-.dark .card{background:#211a16;border-color:#3a2e28}.dark .card p{color:#b9a99e}
-.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px}
-.big{font-size:44px;font-weight:800;line-height:1;margin:12px 0 6px}
-.big small{font-size:17px;font-weight:500;color:#b9a99e}
-.hl{border:2px solid var(--coral)!important}
-details{border-bottom:1px solid var(--line);padding:18px 0}
-summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::after{content:"+";color:var(--coral2);font-size:24px;line-height:1}
-details[open] summary::after{content:"−"}
-details p{margin:10px 0 0;color:var(--mute);max-width:720px}
-.final{text-align:center}
-.final p{color:var(--mute);margin:0 auto 24px;max-width:520px}
-footer{padding:28px 0;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
-@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);gap:32px;padding-bottom:48px}.phone{width:min(300px,88%)}section{padding:56px 0}}
-@media(prefers-reduced-motion:reduce){.btn{transition:none}}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+.t{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:.92em}
+
+nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:17px;text-decoration:none}
+.logo svg{width:20px;height:20px;stroke:var(--accent-ink);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.navlink{font-size:15px;font-weight:500;text-decoration:none;color:var(--sec);transition:color .15s var(--ease)}
+.navlink:hover{color:var(--ink)}
+
+.btn{display:inline-flex;align-items:center;height:48px;padding:0 20px;border-radius:10px;font:500 16px/1 var(--sans);text-decoration:none;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,.navlink:focus-visible,summary:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px}
+.primary{background:var(--accent);color:var(--on-accent)}
+.primary:hover{background:#a24734}
+.secondary{background:var(--raised);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.secondary:hover{background:var(--card)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center;min-height:min(calc(100svh - 64px),840px);padding:32px 0 64px}
+h1{font-variant-numeric:tabular-nums;font-weight:500;font-size:clamp(40px,5.6vw,64px);line-height:1.04;letter-spacing:-.03em;margin:0 0 24px;max-width:14ch}
+.lead{font-size:19px;line-height:1.55;color:var(--sec);max-width:36rem;margin:0 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.note{margin:16px 0 0;font-size:14px;color:var(--mute)}
+.phone{justify-self:end;width:min(360px,100%);aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:var(--raised);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.phone video{display:block;width:100%;height:100%;object-fit:cover}
+
+section{padding:96px 0}
+h2{font-weight:500;font-size:clamp(30px,3.6vw,40px);line-height:1.12;letter-spacing:-.02em;margin:0 0 16px}
+.sub{color:var(--sec);max-width:36rem;margin:0 0 48px;font-size:17px}
+
+.offer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px;padding:24px 28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.offer p{margin:0;font-size:17px;color:var(--sec);max-width:40rem}
+.offer b{display:block;font-weight:500;color:var(--ink);font-size:20px;margin-bottom:4px}
+.offer a{font-weight:500;color:var(--accent-ink);text-decoration:none;white-space:nowrap}
+.offer a:hover{text-decoration:underline;text-underline-offset:4px}
+
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px}
+.why h3{font-weight:500;font-size:19px;margin:0 0 8px}
+.why p{margin:0;color:var(--sec)}
+
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:32px}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:16px}
+.steps .t{color:var(--accent-ink);padding-top:2px}
+.steps h3{font-weight:500;font-size:19px;margin:0 0 4px}
+.steps p{margin:0;color:var(--sec)}
+
+.day{border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line),0 8px 24px rgba(0,0,0,.06);padding:8px}
+.day header{display:flex;justify-content:space-between;align-items:baseline;padding:16px 16px 12px}
+.day header b{font-weight:500;font-size:17px}
+.day header span{font-size:13px;color:var(--mute)}
+.row{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;min-height:56px;padding:8px 16px;border-radius:8px}
+.row+.row{box-shadow:0 -1px 0 var(--line)}
+.row .t{color:var(--sec)}
+.row b{display:block;font-weight:500;font-size:15px}
+.row small{display:block;font-size:13px;color:var(--mute)}
+.st{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:6px;white-space:nowrap}
+.st i{width:6px;height:6px;border-radius:50%;background:var(--mute)}
+.st.ok{color:var(--ink)}.st.ok i{background:#4a9a6a}
+.row.new{background:var(--raised)}
+.st.nw i{background:var(--accent-ink)}
+
+.price{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px}
+.plan{padding:28px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.plan.main{box-shadow:inset 0 0 0 1px var(--accent-ink)}
+.plan h3{font-weight:500;font-size:16px;color:var(--sec);margin:0 0 16px}
+.fig{font-weight:500;font-size:40px;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:0 0 16px}
+.fig small{font-size:16px;color:var(--mute);letter-spacing:0;font-weight:400}
+.plan p{margin:0;color:var(--sec);font-size:15px}
+
+.faq{max-width:760px}
+details{box-shadow:0 1px 0 var(--line);padding:20px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px;font-weight:500;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary svg{flex:none;width:18px;height:18px;stroke:var(--mute);fill:none;stroke-width:1.5;margin-top:4px;transition:transform .18s var(--ease)}
+details[open] summary svg{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--sec);max-width:40rem}
+
+.final{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.final p{margin:0;color:var(--sec);max-width:32rem}
+footer{padding:32px 0;font-size:14px;color:var(--mute);box-shadow:0 -1px 0 var(--line)}
+footer a{text-decoration:none;color:var(--sec)}
+
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;gap:48px;min-height:0;padding:48px 0 64px}
+  h1{font-size:40px;max-width:none}
+  .lead{font-size:18px}
+  .phone{justify-self:center;width:min(320px,100%)}
+  section{padding:72px 0}
+  .why,.how{grid-template-columns:1fr;gap:32px 0}
+  .price{grid-template-columns:1fr}
+  .day header span{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
+
 <div class="w">
-<nav><a class="logo" href="#"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></i>Нагадайка</a>
-<a class="btn sm" href="https://t.me/nahadaika_bot">Спробувати</a></nav>
+<nav>
+  <a class="logo" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Нагадайка</a>
+  <a class="navlink" href="https://t.me/nahadaika_bot">Відкрити бота</a>
+</nav>
 
 <div class="hero">
-<div>
-<h1>Клієнти записуються самі — 24/7, прямо в Telegram</h1>
-<p class="lead">Без дзвінків і без «а є віконце на четвер?» у Direct. Клієнт обирає послугу й вільний час, а бот сам нагадує йому про візит за день і за 2 години.</p>
-<div class="ctas"><a class="btn" href="https://t.me/nahadaika_bot">Підключити безкоштовно</a><a class="btn ghost" href="#how">Як це працює</a></div>
-<p class="note">14 днів безкоштовно · налаштування за 5 хвилин · без картки</p>
-</div>
-<div class="phone"><video src="demo.mp4" poster="poster.jpg" autoplay muted loop playsinline aria-label="Демо: клієнтка записується в боті, майстру приходить сповіщення, бот нагадує про візит"></video></div>
-</div>
+  <div>
+    <h1>Клієнтка записалась о 23:40, поки ви спали</h1>
+    <p class="lead">Онлайн-запис у Telegram для майстрів манікюру, брів і вій. Клієнт сам обирає послугу й вільний час, а бот нагадує йому про візит за день і за 2 години</p>
+    <div class="ctas">
+      <a class="btn primary" href="https://t.me/nahadaika_bot">Спробувати 14 днів безкоштовно</a>
+      <a class="btn secondary" href="#how">Як це працює</a>
+    </div>
+    <p class="note">Налаштування за 5 хвилин, без картки</p>
+  </div>
+  <div class="phone"><video src="demo.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Клієнтка записується в боті, майстру приходить сповіщення, бот нагадує про візит"></video></div>
 </div>
 
-<div class="band"><div class="w"><b>Перші 10 майстрів — безкоштовно назавжди</b><a class="btn sm" href="https://t.me/nahadaika_bot">Хочу бути серед них</a></div></div>
+<div class="offer">
+  <p><b>Перші 10 майстрів користуються безкоштовно назавжди</b>Натомість просимо чесний відгук через пару тижнів і дозвіл показати вашу сторінку запису як приклад</p>
+  <a href="https://t.me/nahadaika_bot">Хочу бути серед них →</a>
+</div>
+</div>
 
 <section><div class="w">
-<h2>Чому майстри переходять на онлайн-запис</h2>
-<div class="grid" id="benefits"></div>
+  <h2>Менше листування, менше неявок</h2>
+  <p class="sub">Те, що зараз забирає час між клієнтами, бот робить сам</p>
+  <div class="why">
+    <div><h3>Без «а є віконце на четвер?»</h3><p>Клієнт бачить вільний час і записується сам, навіть уночі. Вам не треба відповідати в Direct між процедурами</p></div>
+    <div><h3>Нагадування з кнопкою «Буду»</h3><p>За день і за 2 години до візиту. Ви бачите, хто підтвердив, а хто, можливо, не прийде</p></div>
+    <div><h3>Перенести чи скасувати в один дотик</h3><p>Клієнт робить це сам, вам приходить сповіщення, а звільнений час одразу бачать інші</p></div>
+    <div><h3>Відгуки після візиту</h3><p>Бот питає оцінку. Задоволених веде на вашу сторінку в Google Maps, а скарги бачите тільки ви</p></div>
+  </div>
 </div></section>
 
-<section id="how" style="padding-top:0"><div class="w">
-<h2>Як це працює</h2>
-<div class="steps" id="steps"></div>
+<section id="how" style="padding-top:0"><div class="w how">
+  <div>
+    <h2>Як це працює</h2>
+    <p class="sub">Все в Telegram, нічого встановлювати не треба ні вам, ні клієнтам</p>
+    <ol class="steps">
+      <li><span class="t">5 хв</span><div><h3>Налаштуйте в боті</h3><p>Назва, послуги з цінами, майстри й графік роботи</p></div></li>
+      <li><span class="t">1 раз</span><div><h3>Поставте посилання в шапку Instagram</h3><p>І надсилайте його клієнтам замість «напишіть у Direct»</p></div></li>
+      <li><span class="t">щодня</span><div><h3>Отримуйте записи</h3><p>Кожен новий запис, підтвердження й скасування приходять вам у Telegram</p></div></li>
+    </ol>
+  </div>
+  <div class="day" aria-label="Приклад: так майстер бачить записи на день">
+    <header><b>Записи на п'ятницю, 18.12</b><span>кабінет майстра</span></header>
+    <div class="row"><span class="t">09:00</span><div><b>Ірина</b><small>Манікюр з покриттям</small></div><span class="st ok"><i></i>буде</span></div>
+    <div class="row"><span class="t">11:00</span><div><b>Олена</b><small>Манікюр з покриттям</small></div><span class="st ok"><i></i>буде</span></div>
+    <div class="row new"><span class="t">13:30</span><div><b>Катерина</b><small>Корекція брів</small></div><span class="st nw"><i></i>новий запис</span></div>
+    <div class="row"><span class="t">15:00</span><div><b>Марія</b><small>Педикюр</small></div><span class="st"><i></i>чекаємо</span></div>
+    <div class="row"><span class="t">17:30</span><div><b>Вікторія</b><small>Дизайн, 2 нігтя</small></div><span class="st"><i></i>чекаємо</span></div>
+  </div>
 </div></section>
 
-<section class="dark"><div class="w">
-<h2>Ціна</h2>
-<div class="price">
-<div class="card hl"><h3>Пробний період</h3><div class="big">0 грн <small>/ 14 днів</small></div><p>Усі функції. Без картки й без зобов'язань.</p></div>
-<div class="card"><h3>Підписка</h3><div class="big">250 грн <small>/ міс</small></div><p>Переказ на картку. Або 300 ⭐ Telegram Stars на місяць — оплата прямо в Telegram.</p></div>
-<div class="card"><h3>Приведи колегу</h3><div class="big">+1 міс</div><p>Безкоштовно за кожного майстра, який підключився за вашим посиланням і оплатив підписку.</p></div>
-</div>
+<section style="padding-top:0"><div class="w">
+  <h2>Ціна</h2>
+  <p class="sub">Без автосписань, поки ви самі не оформите підписку</p>
+  <div class="price">
+    <div class="plan main"><h3>Спочатку</h3><div class="fig">0 грн <small>14 днів</small></div><p>Усі функції. Бот попередить за 3 дні до кінця пробного періоду</p></div>
+    <div class="plan"><h3>Далі</h3><div class="fig">250 грн <small>на місяць</small></div><p>Переказом на картку або 300 Stars прямо в Telegram</p></div>
+    <div class="plan"><h3>Приведи колегу</h3><div class="fig">+1 міс</div><p>За кожного майстра, який підключився за вашим посиланням і оплатив підписку</p></div>
+  </div>
 </div></section>
 
-<section><div class="w">
-<h2>Часті питання</h2>
-<div id="faq"></div>
+<section style="padding-top:0"><div class="w faq">
+  <h2>Часті питання</h2>
+  <details><summary>Клієнту треба щось встановлювати?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Ні. Достатньо Telegram. Клієнт переходить за вашим посиланням і записується за пів хвилини.</p></details>
+  <details><summary>А якщо в мене кілька майстрів?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Можна додати до 10 майстрів. Клієнт обирає конкретного або будь-якого вільного.</p></details>
+  <details><summary>Як змінити послуги чи графік?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>У кабінеті майстра в боті: послуги, графік, майстри. Зміни діють одразу.</p></details>
+  <details><summary>Що буде, коли клієнт не може прийти?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Він переносить або скасовує запис у боті. Вам приходить сповіщення, а клієнти з листа очікування дізнаються, що час звільнився.</p></details>
+  <details><summary>Що буде після 14 днів?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Бот попередить за 3 дні. Якщо не оплатите, нові записи тимчасово зупиняться. Нічого не списується, якщо ви самі не оформили підписку в Stars.</p></details>
+  <details><summary>Як оплатити?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Переказом на картку або через Telegram Stars, тоді це щомісячна підписка прямо в Telegram.</p></details>
 </div></section>
 
-<section class="final" style="padding-top:0"><div class="w">
-<h2>Спробуйте на собі</h2>
-<p>Відкрийте бота й натисніть «Спробувати як клієнт» — побачите те саме, що бачитимуть ваші клієнти.</p>
-<a class="btn" href="https://t.me/nahadaika_bot">Відкрити @nahadaika_bot</a>
+<section style="padding-top:0"><div class="w final">
+  <div><h2>Подивіться очима клієнта</h2><p>Відкрийте бота й натисніть «Спробувати як клієнт». Побачите те саме, що бачитимуть ваші клієнти</p></div>
+  <a class="btn primary" href="https://t.me/nahadaika_bot">Відкрити @nahadaika_bot</a>
 </div></section>
 
-<footer><div class="w">Нагадайка · онлайн-запис і нагадування в Telegram · <a href="https://t.me/nahadaika_bot">t.me/nahadaika_bot</a></div></footer>
-
-<script>
-{
-const I={phone:'<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/><path d="M2 2l20 20"/>',bell:'<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',chat:'<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>'};
-const B=[['phone','Без дзвінків','Вам не треба відповідати на телефон між клієнтами — запис приходить сам.'],['chat','Без листування в Direct','Клієнт бачить вільні віконця й обирає сам, навіть о 23:40.'],['bell','Менше неявок','Бот нагадує за день і за 2 години з кнопкою «Буду». Ви бачите, хто підтвердив.'],['clock','5 хвилин на старт','Напишіть послуги, ціни й графік — і отримайте посилання для шапки Instagram.']];
-document.getElementById('benefits').innerHTML=B.map(([i,h,p])=>`<div class="card"><div class="ic"><svg viewBox="0 0 24 24">${I[i]}</svg></div><h3>${h}</h3><p>${p}</p></div>`).join('');
-const S=[['Налаштуйте за 5 хвилин','Відкрийте бота, напишіть назву, послуги з цінами, майстрів і графік роботи.'],['Поставте посилання','Додайте своє посилання в шапку Instagram і надсилайте клієнтам замість «напишіть у Direct».'],['Отримуйте записи','Кожен новий запис, підтвердження й скасування приходять вам у Telegram.']];
-document.getElementById('steps').innerHTML=S.map(([h,p])=>`<div class="step"><h3>${h}</h3><p>${p}</p></div>`).join('');
-const F=[['Клієнту треба щось встановлювати?','Ні. Достатньо Telegram, який є майже в кожного. Клієнт переходить за вашим посиланням і записується за пів хвилини.'],['А якщо в мене кілька майстрів?','Можна додати до 10 майстрів. Клієнт обирає конкретного або «будь-який вільний».'],['Як змінити послуги чи графік?','У кабінеті майстра в боті: «Послуги», «Графік», «Майстри». Зміни діють одразу.'],['Чи може клієнт перенести або скасувати запис?','Так, у «Мої записи». Вам приходить сповіщення, а звільнений час одразу стає доступним іншим.'],['Що буде після 14 днів?','Бот попередить за 3 дні. Якщо не оплатите, нові записи тимчасово зупиняться — нічого не списується автоматично, якщо ви не оформили підписку в Stars.'],['Як оплатити?','Переказом на картку (підтвердження вручну) або Telegram Stars — автоматична щомісячна підписка прямо в Telegram.']];
-document.getElementById('faq').innerHTML=F.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
-}
-</script>
+<footer><div class="w">Нагадайка, онлайн-запис і нагадування в Telegram · <a href="https://t.me/nahadaika_bot">t.me/nahadaika_bot</a></div></footer>
 </body>
 </html>
